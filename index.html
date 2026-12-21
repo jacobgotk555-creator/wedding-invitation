@@ -49,6 +49,7 @@
     --radius: 0px;
     --shadow: none;
     --gap: 12px;
+    --body-size: clamp(13.5px, 3.6vw, 14.5px);
   }
 
   *, *::before, *::after { box-sizing: border-box; }
@@ -198,15 +199,20 @@
   }
   /* ---------- 3. 인사말 ---------- */
   .greeting-card { padding: 34px 22px 30px; text-align: center; }
-  .greeting-body {
+  /* 공통 본문 타이포: 인사말(.greeting-body)·맺음말(.closing-msg) 동일 규격 */
+  .greeting-body,
+  .closing-msg {
     margin: 0;
-    font-size: clamp(13px, 3.55vw, 15px);
-    line-height: 2.05;
-    color: var(--ink-soft);
+    font-family: inherit;
+    font-size: var(--body-size);
+    font-weight: 400;
+    line-height: 1.9;
     letter-spacing: -.005em;
+    color: var(--ink-soft);
   }
   .greeting-body + .greeting-body { margin-top: 18px; }
-  .greeting-body .gline { display: block; }
+  .greeting-body .gline,
+  .closing-msg .gline { display: block; }
   /* ---------- 2. 신랑 · 신부 ---------- */
   .family-card {
     display: grid;
@@ -264,11 +270,11 @@
   .day-card { padding: 30px 18px 28px; text-align: center; }
   .cal-title {
     margin: 0 0 8px;
-    font-size: clamp(13px, 3.55vw, 15px);
+    font-size: 12px;
     font-weight: 400;
-    letter-spacing: .16em;
+    letter-spacing: .14em;
     line-height: 1.4;
-    color: var(--ink);
+    color: var(--muted);
   }
   .cal-head {
     margin: 0 0 16px;
@@ -477,13 +483,13 @@
     justify-content: center;
     gap: 12px;
     width: 100%;
-    padding: 28px 22px;
+    padding: 28px 12px;
     border: 0;
     border-radius: var(--radius);
     background: none;
     color: var(--ink);
     font: inherit;
-    font-size: clamp(14px, 3.6vw, 15px);
+    font-size: clamp(9px, 3.05vw, 12.5px);
     letter-spacing: .03em;
     line-height: 1.9;
     text-align: center;
@@ -492,6 +498,8 @@
     appearance: none;
   }
   .acct-main-btn:focus-visible { outline: 2px solid rgba(245, 243, 238, .5); outline-offset: -4px; }
+  .acct-intro { display: block; }
+  .acct-line { display: block; white-space: nowrap; }
   .acct-arrow {
     flex: none;
     width: 13px;
@@ -614,16 +622,9 @@
 
   /* ---------- 7. 맺음말 + 공유 ---------- */
   .closing-card { padding: 36px 20px 32px; text-align: center; }
-  .closing-msg {
-    margin: 0;
-    font-size: clamp(13.5px, 3.6vw, 15px);
-    line-height: 2.05;
-    color: var(--ink-soft);
-  }
-  .closing-msg .gline { display: block; }
   .closing-monogram {
     display: block;
-    width: 70px;
+    width: 54px;
     height: auto;
     margin: 18px auto 12px;
     pointer-events: none;
@@ -635,16 +636,22 @@
   }
   .closing-sign {
     margin: 12px 0 0;
-    font-size: 12.5px;
-    letter-spacing: .08em;
-    color: var(--ink-soft);
+    font-size: var(--body-size);
+    letter-spacing: .02em;
+    color: var(--ink);
     line-height: 1.6;
+  }
+  .closing-sign .sign-label {
+    font-size: 12px;
+    letter-spacing: .04em;
+    color: var(--muted);
   }
   .closing-sign .heart {
     display: inline-block;
     margin: 0 2px;
     font-size: .78em;
     vertical-align: .12em;
+    color: var(--ink);
   }
   .share-section { margin-top: var(--gap); }
   .share-card { padding: 20px; }
@@ -855,13 +862,13 @@
     <div class="card family-card">
       <div class="family-col">
         <p class="family-role">신랑</p>
-        <p class="family-parents">박성오 <span class="heart" aria-hidden="true">♥</span> 김형옥</p>
-        <p class="family-child"><span class="family-relation">의 차남</span> 박지수</p>
+        <p class="family-parents">박성오 <span class="heart" aria-hidden="true">♥</span> 김형옥<span class="family-poss">의</span></p>
+        <p class="family-child"><span class="family-relation">차남</span> 박지수</p>
       </div>
       <div class="family-col">
         <p class="family-role">신부</p>
-        <p class="family-parents">이승희 <span class="heart" aria-hidden="true">♥</span> 안애경</p>
-        <p class="family-child"><span class="family-relation">의 장녀</span> 이유진</p>
+        <p class="family-parents">이승희 <span class="heart" aria-hidden="true">♥</span> 안애경<span class="family-poss">의</span></p>
+        <p class="family-child"><span class="family-relation">장녀</span> 이유진</p>
       </div>
     </div>
   </section>
@@ -971,7 +978,7 @@
   <section class="section reveal" aria-label="마음 전하실 곳">
     <div class="card acct-card">
       <button class="acct-main-btn" type="button" aria-expanded="false" aria-controls="acctMain">
-        <span>마음을 전하고 싶다는 분들이 계셔서<br>조심스럽게 남겨 둡니다.<br>축하해 주시는 것만으로 충분하니<br>부담 갖지 않으셨으면 합니다.</span>
+        <span class="acct-intro"><span class="acct-line">마음을 전하고 싶다는 분들이 계셔서 조심스럽게 남겨 둡니다.</span><span class="acct-line">축하해 주시는 것만으로 충분하니 부담 갖지 않으셨으면 합니다.</span></span>
         <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
       </button>
 
@@ -1136,8 +1143,8 @@
         <span class="gline">보내주시는 축하의 마음, 오래오래 기억하겠습니다.</span>
         <span class="gline">저희 두 사람의 결혼 소식을 함께 기뻐해 주셔서 감사합니다.</span>
       </h2>
-      <img class="closing-monogram" src="images/monogram.png" alt="박지수 이유진 모노그램" width="70" height="70" draggable="false">
-      <p class="closing-sign">신랑 박지수 <span class="heart" aria-hidden="true">♥</span> 신부 이유진 올림</p>
+      <img class="closing-monogram" src="images/monogram.png" alt="박지수 이유진 모노그램" width="54" height="54" draggable="false">
+      <p class="closing-sign"><span class="sign-label">신랑</span> <span class="sign-name">박지수</span> <span class="heart" aria-hidden="true">♥</span> <span class="sign-label">신부</span> <span class="sign-name">이유진</span> <span class="sign-label">올림</span></p>
     </div>
   </section>
 
