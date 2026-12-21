@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
 <title>박지수 ♥ 이유진 — 우리 결혼했어요</title>
-<meta name="description" content="2026년 12월 25일, 가족들끼리 밥 한 끼 먹고 조용히 결혼했어요. 우리의 작은 소식을 전해요.">
+<meta name="description" content="박지수 ♥ 이유진 · 우리 결혼했어요!">
 <meta name="theme-color" content="#0D0D0F">
 
 <!-- ▼ Open Graph: 카카오톡 공유 미리보기 -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="박지수 ♥ 이유진">
 <meta property="og:title" content="박지수 ♥ 이유진, 우리 결혼했어요">
-<meta property="og:description" content="2026년 12월 25일 — 거창한 식 대신 가족들끼리 밥 한 끼 먹고 조용히 치웠어요. 우리의 작은 소식을 전해요.">
+<meta property="og:description" content="박지수 ♥ 이유진 · 우리 결혼했어요!">
 <meta property="og:url" content="https://jacobgotk555-creator.github.io/wedding-invitation/">
 <meta property="og:image" content="https://jacobgotk555-creator.github.io/wedding-invitation/images/poster.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="박지수와 이유진">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="박지수 ♥ 이유진, 우리 결혼했어요">
-<meta name="twitter:description" content="2026년 12월 25일, 가족들끼리 밥 한 끼 먹고 조용히 치웠어요.">
+<meta name="twitter:description" content="박지수 ♥ 이유진 · 우리 결혼했어요!">
 <meta name="twitter:image" content="https://jacobgotk555-creator.github.io/wedding-invitation/images/poster.jpg">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%8C%3C/text%3E%3C/svg%3E">
@@ -55,9 +55,34 @@
     overflow-x: hidden;
     overflow-x: clip;
   }
-  html, body { max-width: 100%; }
+  html, body {
+    max-width: 100%;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+  img, video {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-user-drag: none;
+    user-drag: none;
+    pointer-events: none;
+  }
+  input, textarea { -webkit-user-select: text; user-select: text; }
   [hidden] { display: none !important; }
-  ::selection { background: var(--ink); color: var(--bg); }
+  ::selection { background: transparent; color: inherit; }
+
+  /* 저장·우클릭·길게 누르기 방지용 투명 보호 레이어 */
+  .media-shield {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    background: transparent;
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+  }
 
   body {
     margin: 0;
@@ -137,21 +162,11 @@
 
   /* ---------- 1. 히어로 (최상단 영상) ---------- */
   .hero { padding: 30px 22px 0; text-align: center; }
-  .hero-script {
-    margin: 0 0 16px;
-    font-family: 'Great Vibes', cursive;
-    font-size: clamp(38px, 11.5vw, 46px);
-    font-weight: 400;
-    line-height: 1.15;
-    letter-spacing: .01em;
-    color: var(--ink);
-  }
   .hero-media {
     position: relative;
     width: 100%;
     aspect-ratio: 9 / 16;
-    max-height: 78vh;
-    max-height: 78dvh;
+    max-height: none;
     margin: 0 auto;
     border-radius: 22px;
     overflow: hidden;
@@ -164,8 +179,8 @@
     display: block;
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    object-position: center 50%;
+    object-fit: contain;
+    object-position: center;
   }
   .hero-media::after {
     content: "";
@@ -215,32 +230,9 @@
     font-size: .62em;
     vertical-align: .14em;
   }
-  .hero-date {
-    margin: 10px 0 0;
-    font-size: 14px;
-    letter-spacing: .16em;
-    color: var(--ink-soft);
-  }
 
-  /* ---------- 2. 인사말 (Invitation) ---------- */
-  .greeting-card { padding: 30px 20px 28px; text-align: center; }
-  .divider {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    margin: 14px auto 18px;
-    color: var(--muted);
-    font-size: 9px;
-    line-height: 1;
-  }
-  .divider::before,
-  .divider::after {
-    content: "";
-    width: 32px;
-    height: 1px;
-    background: var(--line-strong);
-  }
+  /* ---------- 2. 인사말 ---------- */
+  .greeting-card { padding: 34px 22px 30px; text-align: center; }
   .greeting-body {
     margin: 0;
     font-size: clamp(13px, 3.55vw, 15px);
@@ -248,19 +240,80 @@
     color: var(--ink-soft);
     letter-spacing: -.005em;
   }
-  .greeting-body + .greeting-body { margin-top: 16px; }
-  .gline { display: block; white-space: nowrap; }
+  .greeting-body + .greeting-body { margin-top: 18px; }
+  .greeting-body .gline { display: block; }
   .greeting-sign {
-    margin: 20px 0 0;
+    margin: 22px 0 0;
     font-size: 12.5px;
     letter-spacing: .14em;
     color: var(--muted);
   }
+  .greeting-sign .heart {
+    display: inline-block;
+    margin: 0 1px;
+    font-size: .78em;
+    vertical-align: .12em;
+    color: var(--muted);
+  }
 
-  /* ---------- 3. 달력 & 카운트다운 (The Day) ---------- */
-  .day-card { padding: 30px 18px 26px; text-align: center; }
+  /* ---------- 3. 신랑 · 신부 ---------- */
+  .family-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 28px 10px;
+    text-align: center;
+  }
+  .family-col { position: relative; padding: 0 8px; }
+  .family-col + .family-col::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 64px;
+    background: var(--line);
+  }
+  .family-role {
+    margin: 0;
+    font-size: 11.5px;
+    letter-spacing: .32em;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .family-parents {
+    margin: 12px 0 0;
+    font-size: 15px;
+    letter-spacing: .03em;
+    color: var(--ink);
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+  .family-parents .heart {
+    display: inline-block;
+    margin: 0 1px;
+    font-size: .66em;
+    vertical-align: .12em;
+  }
+  .family-child {
+    margin: 6px 0 0;
+    font-size: 15px;
+    letter-spacing: .03em;
+    color: var(--ink);
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+  .family-relation {
+    margin-right: 3px;
+    font-size: 11.5px;
+    letter-spacing: 0;
+    color: var(--muted);
+  }
+
+  /* ---------- 4. 달력 ---------- */
+  .day-card { padding: 30px 18px 28px; text-align: center; }
   .cal-head {
-    margin: 18px 0 14px;
+    margin: 0 0 14px;
     font-size: 15px;
     letter-spacing: .18em;
     color: var(--ink);
@@ -303,69 +356,13 @@
     line-height: 1;
     color: var(--ink);
   }
-  .dday-badge {
-    display: inline-block;
-    margin-top: 18px;
-    padding: 4px 15px;
-    border: 1px solid var(--line-strong);
-    border-radius: 999px;
-    font-size: 12px;
-    letter-spacing: .16em;
-    line-height: 1.6;
-    color: var(--ink);
-    font-variant-numeric: tabular-nums;
-  }
-  .countdown {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 8px;
-    margin-top: 14px;
-  }
-  .cd-cell {
-    padding: 11px 2px 9px;
-    border-radius: 14px;
-    background: rgba(255, 255, 255, .035);
-    border: 1px solid var(--line);
-  }
-  .cd-cell strong {
-    display: block;
-    font-size: 21px;
-    font-weight: 400;
-    line-height: 1.25;
-    letter-spacing: .02em;
-    color: var(--ink);
-    font-variant-numeric: tabular-nums;
-  }
-  .cd-cell span {
-    display: block;
-    margin-top: 3px;
-    font-size: 9px;
-    letter-spacing: .18em;
-    color: var(--muted);
-    line-height: 1.4;
-  }
-  .day-caption {
-    margin: 16px 0 0;
-    font-size: 13px;
-    letter-spacing: .05em;
-    color: var(--ink-soft);
-    line-height: 1.6;
-  }
-  .day-caption .heart {
-    display: inline-block;
-    margin: 0 2px;
-    font-size: .8em;
-    vertical-align: .1em;
-  }
-  .day-caption .date { white-space: nowrap; }
-
-  /* ---------- 4. 갤러리 (Gallery) ---------- */
+  /* ---------- 5. 갤러리 ---------- */
   .gallery { text-align: center; }
   .gallery-stage {
     position: relative;
     width: 100%;
     aspect-ratio: 4 / 5;
-    margin: 20px auto 0;
+    margin: 0 auto;
     border-radius: 22px;
     overflow: hidden;
     background: linear-gradient(145deg, #1C1C21 0%, #131316 100%);
@@ -416,6 +413,7 @@
   }
   .photo-empty svg { width: 30px; height: 30px; color: #85827C; }
   .gallery-stage.is-loaded .photo-empty { display: none; }
+  .gallery-stage .media-shield { z-index: 2; }
 
   .stage-nav {
     position: absolute;
@@ -495,22 +493,67 @@
   .thumb.is-active { border-color: var(--ink); }
   .thumb:focus-visible { outline: 2px solid rgba(245, 243, 238, .55); outline-offset: 2px; }
 
-  /* ---------- 5. 마음 전하실 곳 (With Heart) ---------- */
-  .acct-card { padding: 30px 0 4px; text-align: center; }
-  .acct-head { padding: 0 20px; }
-  .acct-list {
-    margin-top: 18px;
-    text-align: left;
-    border-top: 1px solid var(--line);
+  /* ---------- 6. 마음 전하실 곳 (다단 아코디언) ---------- */
+  .acct-card { padding: 4px 0; text-align: center; }
+  .acct-main-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    padding: 28px 22px;
+    border: 0;
+    border-radius: var(--radius);
+    background: none;
+    color: var(--ink);
+    font: inherit;
+    font-size: clamp(14px, 3.6vw, 15px);
+    letter-spacing: .03em;
+    line-height: 1.9;
+    text-align: center;
+    cursor: pointer;
+    -webkit-appearance: none;
+    appearance: none;
   }
-  .acct-item + .acct-item { border-top: 1px dashed var(--line); }
+  .acct-main-btn:focus-visible { outline: 2px solid rgba(245, 243, 238, .5); outline-offset: -4px; }
+  .acct-arrow {
+    flex: none;
+    width: 13px;
+    height: 13px;
+    color: var(--muted);
+    transition: transform .38s cubic-bezier(.4, 0, .2, 1), color .2s ease;
+  }
+  [aria-expanded="true"] > .acct-arrow { transform: rotate(180deg); color: var(--ink); }
+  .acct-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows .38s cubic-bezier(.4, 0, .2, 1);
+  }
+  .acct-panel-inner { overflow: hidden; min-height: 0; }
+
+  .acct-side-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 0 16px 10px;
+    padding: 18px 0 10px;
+    border-top: 1px solid var(--line);
+    text-align: left;
+  }
+  .acct-side {
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    background: rgba(255, 255, 255, .02);
+    overflow: hidden;
+  }
   .acct-toggle {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 12px;
+    gap: 10px;
     width: 100%;
-    padding: 19px 20px;
+    padding: 14px 18px;
     border: 0;
     background: none;
     color: var(--ink);
@@ -524,82 +567,97 @@
     appearance: none;
   }
   .acct-toggle:focus-visible { outline: 2px solid rgba(245, 243, 238, .5); outline-offset: -2px; }
-  .acct-heart { flex: none; font-size: 17px; line-height: 1; color: var(--ink); }
-  .acct-panel {
-    display: grid;
-    grid-template-rows: 0fr;
-    transition: grid-template-rows .38s cubic-bezier(.4, 0, .2, 1);
+  .acct-side-btn {
+    padding: 15px 20px;
+    font-size: 15px;
+    letter-spacing: .3em;
   }
-  .acct-panel-inner { overflow: hidden; }
+  .acct-person-list { border-top: 1px solid var(--line); }
+  .acct-person + .acct-person { border-top: 1px dashed var(--line); }
+  .acct-person-btn {
+    padding: 13px 20px;
+    font-size: 14px;
+    letter-spacing: .04em;
+  }
+  .acct-person-btn .acct-arrow { width: 12px; height: 12px; }
   .acct-content {
     display: flex;
     align-items: center;
+    justify-content: space-between;
     gap: 12px;
     margin: 0 20px;
-    padding: 15px 0 19px;
+    padding: 13px 0 16px;
     border-top: 1px dashed var(--line);
   }
-  .acct-info {
+  .acct-num {
     flex: 1;
     min-width: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 4px;
-  }
-  .acct-owner {
-    font-size: 12px;
-    letter-spacing: .04em;
-    color: var(--muted);
-    line-height: 1.4;
-  }
-  .acct-num {
-    font-size: 14.5px;
-    color: var(--ink);
+    font-size: 14px;
+    color: var(--ink-soft);
     line-height: 1.55;
     letter-spacing: .01em;
     word-break: break-all;
   }
   .copy-btn {
     flex: none;
-    padding: 8px 15px;
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
     border: 1px solid var(--line-strong);
-    border-radius: 999px;
+    border-radius: 50%;
     background: transparent;
     color: var(--ink);
-    font: inherit;
-    font-size: 12.5px;
-    line-height: 1.4;
-    white-space: nowrap;
+    line-height: 1;
     cursor: pointer;
     -webkit-appearance: none;
     appearance: none;
     transition: transform .12s ease, background .2s ease, color .2s ease, border-color .2s ease;
   }
-  .copy-btn:active { transform: scale(.95); }
+  .copy-btn svg { display: block; width: 17px; height: 17px; }
+  .copy-btn .icon-check { display: none; }
+  .copy-btn:active { transform: scale(.93); }
   .copy-btn.copied {
     background: var(--ink);
     border-color: var(--ink);
     color: #0D0D0F;
   }
+  .copy-btn.copied .icon-copy { display: none; }
+  .copy-btn.copied .icon-check { display: block; }
 
-  /* ---------- 6. 맺음말 + 공유 ---------- */
-  .closing-card { padding: 34px 20px 26px; text-align: center; }
+  /* ---------- 7. 맺음말 + 공유 ---------- */
+  .closing-card { padding: 36px 20px 32px; text-align: center; }
   .closing-msg {
     margin: 0;
     font-size: clamp(13.5px, 3.6vw, 15px);
     line-height: 2.05;
     color: var(--ink-soft);
   }
+  .closing-msg .gline { display: block; }
   .closing-script {
-    margin: 12px 0 0;
+    margin: 20px 0 0;
     font-family: 'Great Vibes', cursive;
     font-size: 36px;
     font-weight: 400;
     line-height: 1.3;
     color: var(--ink);
   }
-  .closing-card .divider { margin: 16px auto 20px; }
+  .closing-sign {
+    margin: 14px 0 0;
+    font-size: 12.5px;
+    letter-spacing: .08em;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+  .closing-sign .heart {
+    display: inline-block;
+    margin: 0 2px;
+    font-size: .78em;
+    vertical-align: .12em;
+  }
+  .share-section { margin-top: 14px; }
+  .share-card { padding: 20px; }
   .share-btn {
     display: flex;
     align-items: center;
@@ -638,12 +696,6 @@
   .share-btn.kakao:hover { background: #FFEB57; border-color: #FFEB57; }
   .share-btn.kakao:active { background: #F2DA00; }
   .share-btn:focus-visible { outline: 2px solid rgba(245, 243, 238, .55); outline-offset: 2px; }
-  .footer-note {
-    margin: 18px 0 0;
-    font-size: 11.5px;
-    letter-spacing: .14em;
-    color: var(--muted);
-  }
 
   /* ---------- BGM 버튼 (하단 가운데 고정) ---------- */
   .bgm-btn {
@@ -787,15 +839,14 @@
   }
 </style>
 </head>
-<body>
+<body oncontextmenu="return false" ondragstart="return false">
 
 <main class="page" id="page">
 
   <!-- 1. 히어로: 최상단 영상 -->
   <header class="hero">
-    <p class="hero-script">Our Wedding Day</p>
     <div class="hero-media">
-      <video class="hero-video" id="heroVideo" poster="images/poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="박지수와 이유진의 웨딩 포토부스 영상">
+      <video class="hero-video" id="heroVideo" poster="images/poster.jpg" autoplay muted loop playsinline preload="auto" controlsList="nodownload noplaybackrate" disablePictureInPicture disableRemotePlayback aria-label="박지수와 이유진의 웨딩 포토부스 영상">
         <source src="hero.mp4" type="video/mp4">
       </video>
       <div class="hero-hearts" aria-hidden="true">
@@ -810,41 +861,44 @@
         <span style="left:86%;animation-delay:-4.8s;animation-duration:12.5s;font-size:11px;">♥</span>
         <span style="left:93%;animation-delay:-1.1s;animation-duration:9.2s;font-size:8px;">♥</span>
       </div>
+      <div class="media-shield" aria-hidden="true"></div>
     </div>
     <div class="hero-caption">
       <h1 class="hero-names">박지수 <span class="heart" aria-hidden="true">♥</span> 이유진</h1>
-      <p class="hero-date">2026년 12월 25일 (금)</p>
     </div>
   </header>
 
   <!-- 2. 인사말 -->
-  <section class="section reveal" aria-labelledby="greetingTitle">
+  <section class="section reveal" aria-label="인사말">
     <div class="card greeting-card">
-      <p class="script">Invitation</p>
-      <h2 class="section-title" id="greetingTitle">이렇게 결혼했어요</h2>
-      <div class="divider" aria-hidden="true">♥</div>
+      <p class="greeting-body">결혼했습니다.</p>
       <p class="greeting-body">
-        <span class="gline">거창한 결혼식은 생략하고,</span>
-        <span class="gline">2026년 12월 25일 크리스마스에</span>
-        <span class="gline">양가 가족들끼리 모여</span>
-        <span class="gline">밥 한 끼 맛있게 먹고</span>
-        <span class="gline">조용히 결혼했어요.</span>
+        <span class="gline">요란하지 않게, 저희답게 시작했습니다.</span>
+        <span class="gline">식은 올리지 않기로 했지만, 고마운 분들께 소식만큼은 직접 전하고 싶었습니다.</span>
       </p>
-      <p class="greeting-body">
-        <span class="gline">화려하진 않아도</span>
-        <span class="gline">우리의 시작을 함께 기뻐해 주시면</span>
-        <span class="gline">그걸로 충분히 감사합니다.</span>
-      </p>
-      <p class="greeting-sign">박지수 · 이유진 드림</p>
+      <p class="greeting-sign">박지수 <span class="heart" aria-hidden="true">♥</span> 이유진 드림</p>
     </div>
   </section>
 
-  <!-- 3. 달력 & 카운트다운 -->
-  <section class="section reveal" aria-labelledby="dayTitle">
-    <div class="card day-card">
-      <p class="script">The Day</p>
-      <h2 class="section-title" id="dayTitle">우리의 결혼일</h2>
+  <!-- 3. 신랑 · 신부 -->
+  <section class="section reveal" aria-label="신랑 신부">
+    <div class="card family-card">
+      <div class="family-col">
+        <p class="family-role">신랑</p>
+        <p class="family-parents">박성오 <span class="heart" aria-hidden="true">♥</span> 김형옥</p>
+        <p class="family-child"><span class="family-relation">의 차남</span>박지수</p>
+      </div>
+      <div class="family-col">
+        <p class="family-role">신부</p>
+        <p class="family-parents">이승희 <span class="heart" aria-hidden="true">♥</span> 안애경</p>
+        <p class="family-child"><span class="family-relation">의 장녀</span>이유진</p>
+      </div>
+    </div>
+  </section>
 
+  <!-- 4. 달력 -->
+  <section class="section reveal" aria-label="달력">
+    <div class="card day-card">
       <p class="cal-head">2026. 12</p>
       <div class="cal-grid cal-week" aria-hidden="true">
         <span class="is-sun">일</span>
@@ -899,28 +953,14 @@
         <span class="cal-cell is-blank" aria-hidden="true"></span>
         <span class="cal-cell is-blank" aria-hidden="true"></span>
       </div>
-
-      <p class="dday-badge" id="ddayBadge">D-4</p>
-
-      <div class="countdown" role="timer" aria-live="off" aria-label="결혼일까지 남은 시간">
-        <div class="cd-cell"><strong id="cdDays">0</strong><span>DAYS</span></div>
-        <div class="cd-cell"><strong id="cdHours">00</strong><span>HOUR</span></div>
-        <div class="cd-cell"><strong id="cdMin">00</strong><span>MIN</span></div>
-        <div class="cd-cell"><strong id="cdSec">00</strong><span>SEC</span></div>
-      </div>
-
-      <p class="day-caption">지수 <span class="heart" aria-hidden="true">♥</span> 유진의 결혼일 <span class="date">2026. 12. 25</span></p>
     </div>
   </section>
 
-  <!-- 4. 갤러리 -->
-  <section class="section gallery reveal" aria-labelledby="galleryTitle">
-    <p class="script">Gallery</p>
-    <h2 class="section-title" id="galleryTitle">우리의 순간들</h2>
-    <p class="section-sub">사진은 조금씩 채워질 예정이에요</p>
-
+  <!-- 5. 갤러리 -->
+  <section class="section gallery reveal" aria-label="갤러리">
     <figure class="gallery-stage is-empty" id="stage">
       <img id="stageImg" alt="">
+      <span class="media-shield" aria-hidden="true"></span>
       <button class="stage-nav stage-prev" id="stagePrev" type="button" aria-label="이전 사진" hidden>‹</button>
       <button class="stage-nav stage-next" id="stageNext" type="button" aria-label="다음 사진" hidden>›</button>
       <figcaption class="photo-empty">
@@ -942,65 +982,184 @@
     </div>
   </section>
 
-  <!-- 5. 마음 전하실 곳 -->
-  <section class="section reveal" aria-labelledby="heartTitle">
+  <!-- 6. 마음 전하실 곳 (다단 아코디언) -->
+  <section class="section reveal" aria-label="마음 전하실 곳">
     <div class="card acct-card">
-      <div class="acct-head">
-        <p class="script">With Heart</p>
-        <h2 class="section-title" id="heartTitle">마음 전하실 곳</h2>
-        <p class="section-sub">축하의 마음을 전해 주실 분들을 위해</p>
-      </div>
+      <button class="acct-main-btn" type="button" aria-expanded="false" aria-controls="acctMain">
+        <span>마음을 전하고 싶다는 분들이 계셔서<br>조심스레 적어 둡니다.</span>
+        <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
 
-      <div class="acct-list">
+      <div class="acct-panel" id="acctMain" style="grid-template-rows: 0fr;">
+        <div class="acct-panel-inner">
+          <div class="acct-side-list">
 
-        <!-- ▼ 신랑측 계좌: '은행명 계좌번호 (예금주)' 를 실제 계좌로 바꿔 주세요 -->
-        <div class="acct-item">
-          <button class="acct-toggle" type="button" aria-expanded="false" aria-controls="acctGroom">
-            <span class="acct-toggle-label">신랑측 계좌</span>
-            <span class="acct-heart" aria-hidden="true">♡</span>
-          </button>
-          <div class="acct-panel" id="acctGroom" style="grid-template-rows: 0fr;">
-            <div class="acct-panel-inner">
-              <div class="acct-content">
-                <div class="acct-info">
-                  <span class="acct-owner">신랑 박지수</span>
-                  <span class="acct-num">은행명 계좌번호 (예금주)</span>
+            <!-- ▼ 신랑측 -->
+            <div class="acct-side">
+              <button class="acct-toggle acct-side-btn" type="button" aria-expanded="false" aria-controls="acctGroom">
+                <span>신랑</span>
+                <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="acct-panel" id="acctGroom" style="grid-template-rows: 0fr;">
+                <div class="acct-panel-inner">
+                  <div class="acct-person-list">
+
+                    <!-- 신랑 박지수 -->
+                    <div class="acct-person">
+                      <button class="acct-toggle acct-person-btn" type="button" aria-expanded="false" aria-controls="acct-groom-self">
+                        <span>신랑 박지수</span>
+                        <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                      </button>
+                      <div class="acct-panel" id="acct-groom-self" style="grid-template-rows: 0fr;">
+                        <div class="acct-panel-inner">
+                          <div class="acct-content">
+                            <span class="acct-num">은행명 000-0000-0000</span>
+                            <button class="copy-btn" type="button" aria-label="신랑 박지수 계좌번호 복사">
+                              <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- 혼주 부 박성오 -->
+                    <div class="acct-person">
+                      <button class="acct-toggle acct-person-btn" type="button" aria-expanded="false" aria-controls="acct-groom-father">
+                        <span>혼주 부 박성오</span>
+                        <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                      </button>
+                      <div class="acct-panel" id="acct-groom-father" style="grid-template-rows: 0fr;">
+                        <div class="acct-panel-inner">
+                          <div class="acct-content">
+                            <span class="acct-num">은행명 000-0000-0000</span>
+                            <button class="copy-btn" type="button" aria-label="혼주 부 박성오 계좌번호 복사">
+                              <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- 혼주 모 김형옥 -->
+                    <div class="acct-person">
+                      <button class="acct-toggle acct-person-btn" type="button" aria-expanded="false" aria-controls="acct-groom-mother">
+                        <span>혼주 모 김형옥</span>
+                        <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                      </button>
+                      <div class="acct-panel" id="acct-groom-mother" style="grid-template-rows: 0fr;">
+                        <div class="acct-panel-inner">
+                          <div class="acct-content">
+                            <span class="acct-num">은행명 000-0000-0000</span>
+                            <button class="copy-btn" type="button" aria-label="혼주 모 김형옥 계좌번호 복사">
+                              <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
                 </div>
-                <button class="copy-btn" type="button" aria-label="신랑측 계좌번호 복사">복사</button>
               </div>
             </div>
-          </div>
-        </div>
 
-        <!-- ▼ 신부측 계좌: '은행명 계좌번호 (예금주)' 를 실제 계좌로 바꿔 주세요 -->
-        <div class="acct-item">
-          <button class="acct-toggle" type="button" aria-expanded="false" aria-controls="acctBride">
-            <span class="acct-toggle-label">신부측 계좌</span>
-            <span class="acct-heart" aria-hidden="true">♡</span>
-          </button>
-          <div class="acct-panel" id="acctBride" style="grid-template-rows: 0fr;">
-            <div class="acct-panel-inner">
-              <div class="acct-content">
-                <div class="acct-info">
-                  <span class="acct-owner">신부 이유진</span>
-                  <span class="acct-num">은행명 계좌번호 (예금주)</span>
+            <!-- ▼ 신부측 -->
+            <div class="acct-side">
+              <button class="acct-toggle acct-side-btn" type="button" aria-expanded="false" aria-controls="acctBride">
+                <span>신부</span>
+                <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+              </button>
+              <div class="acct-panel" id="acctBride" style="grid-template-rows: 0fr;">
+                <div class="acct-panel-inner">
+                  <div class="acct-person-list">
+
+                    <!-- 신부 이유진 -->
+                    <div class="acct-person">
+                      <button class="acct-toggle acct-person-btn" type="button" aria-expanded="false" aria-controls="acct-bride-self">
+                        <span>신부 이유진</span>
+                        <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                      </button>
+                      <div class="acct-panel" id="acct-bride-self" style="grid-template-rows: 0fr;">
+                        <div class="acct-panel-inner">
+                          <div class="acct-content">
+                            <span class="acct-num">은행명 000-0000-0000</span>
+                            <button class="copy-btn" type="button" aria-label="신부 이유진 계좌번호 복사">
+                              <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- 혼주 부 이승희 -->
+                    <div class="acct-person">
+                      <button class="acct-toggle acct-person-btn" type="button" aria-expanded="false" aria-controls="acct-bride-father">
+                        <span>혼주 부 이승희</span>
+                        <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                      </button>
+                      <div class="acct-panel" id="acct-bride-father" style="grid-template-rows: 0fr;">
+                        <div class="acct-panel-inner">
+                          <div class="acct-content">
+                            <span class="acct-num">은행명 000-0000-0000</span>
+                            <button class="copy-btn" type="button" aria-label="혼주 부 이승희 계좌번호 복사">
+                              <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- 혼주 모 안애경 -->
+                    <div class="acct-person">
+                      <button class="acct-toggle acct-person-btn" type="button" aria-expanded="false" aria-controls="acct-bride-mother">
+                        <span>혼주 모 안애경</span>
+                        <svg class="acct-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+                      </button>
+                      <div class="acct-panel" id="acct-bride-mother" style="grid-template-rows: 0fr;">
+                        <div class="acct-panel-inner">
+                          <div class="acct-content">
+                            <span class="acct-num">은행명 000-0000-0000</span>
+                            <button class="copy-btn" type="button" aria-label="혼주 모 안애경 계좌번호 복사">
+                              <svg class="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+                              <svg class="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+                            </button>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+
+                  </div>
                 </div>
-                <button class="copy-btn" type="button" aria-label="신부측 계좌번호 복사">복사</button>
               </div>
             </div>
+
           </div>
         </div>
-
       </div>
     </div>
   </section>
 
-  <!-- 6. 맺음말 + 공유 -->
-  <section class="section reveal" aria-labelledby="closingTitle">
+  <!-- 7. 맺음말 -->
+  <section class="section reveal" aria-label="맺음말">
     <div class="card closing-card">
-      <h2 class="closing-msg" id="closingTitle">따뜻한 축하의 마음<br>진심으로 감사드립니다.</h2>
-      <p class="closing-script">Jisu &amp; Yujin</p>
-      <div class="divider" aria-hidden="true">♥</div>
+      <h2 class="closing-msg">
+        <span class="gline">보내 주시는 축하, 오래 기억하겠습니다.</span>
+        <span class="gline">소식을 함께 기뻐해 주셔서 감사합니다.</span>
+        <span class="gline">보내 주시는 축하의 마음, 감사히 간직하겠습니다.</span>
+      </h2>
+      <p class="closing-script">Jisu &amp; Youjin</p>
+      <p class="closing-sign">신랑 박지수 <span class="heart" aria-hidden="true">♥</span> 신부 이유진 올림</p>
+    </div>
+  </section>
+
+  <!-- 8. 공유 -->
+  <section class="section share-section reveal" aria-label="공유">
+    <div class="card share-card">
       <div class="share-actions">
         <button class="share-btn kakao" id="kakaoShareBtn" type="button">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -1016,7 +1175,6 @@
           <span>청첩장 링크 복사</span>
         </button>
       </div>
-      <p class="footer-note">박지수 ♥ 이유진 · 2026. 12. 25</p>
     </div>
   </section>
 
@@ -1046,6 +1204,14 @@
 
   function $(sel, root) { return (root || document).querySelector(sel); }
   function $$(sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); }
+
+  /* ---------- 저장·우클릭·길게 누르기 방지 ---------- */
+  document.addEventListener('contextmenu', function (e) { e.preventDefault(); return false; }, { capture: true });
+  document.addEventListener('dragstart', function (e) { e.preventDefault(); return false; }, { capture: true });
+  document.addEventListener('selectstart', function (e) {
+    if (e.target && e.target.tagName && e.target.tagName.toLowerCase() === 'textarea') return;
+    e.preventDefault();
+  }, { capture: true });
 
   /* ---------- 토스트 ---------- */
   var toastEl = $('#toast');
@@ -1086,6 +1252,8 @@
   /* ---------- 히어로 영상 ---------- */
   var heroVideo = $('#heroVideo');
   if (heroVideo) {
+    try { heroVideo.disablePictureInPicture = true; } catch (e) {}
+    try { if (heroVideo.controlsList && heroVideo.controlsList.add) heroVideo.controlsList.add('nodownload'); } catch (e) {}
     var vp = heroVideo.play();
     if (vp && vp.catch) vp.catch(function () { /* 자동재생이 막히면 포스터 유지 */ });
   }
@@ -1157,49 +1325,6 @@
   window.addEventListener('pageshow', function () { checkInView(); });
   setTimeout(checkInView, 350);
   setTimeout(checkInView, 1200);
-
-  /* ---------- 달력 & 카운트다운 ---------- */
-  var DAY_MS = 86400000;
-  var TARGET = new Date('2026-12-25T00:00:00+09:00').getTime();
-  var DAY_END = new Date('2026-12-26T00:00:00+09:00').getTime();
-  var cdDays = $('#cdDays');
-  var cdHours = $('#cdHours');
-  var cdMin = $('#cdMin');
-  var cdSec = $('#cdSec');
-  var ddayBadge = $('#ddayBadge');
-
-  function pad2(n) { return (n < 10 ? '0' : '') + n; }
-
-  function updateCountdown() {
-    if (!ddayBadge) return;
-    var now = Date.now();
-    var d, h, m, s, label;
-    if (now < TARGET) {
-      var diff = TARGET - now;
-      d = Math.floor(diff / DAY_MS);
-      h = Math.floor((diff % DAY_MS) / 3600000);
-      m = Math.floor((diff % 3600000) / 60000);
-      s = Math.floor((diff % 60000) / 1000);
-      label = 'D-' + Math.ceil(diff / DAY_MS);
-    } else if (now < DAY_END) {
-      d = 0; h = 0; m = 0; s = 0;
-      label = 'D-DAY';
-    } else {
-      var past = now - TARGET;
-      d = Math.floor(past / DAY_MS);
-      h = Math.floor((past % DAY_MS) / 3600000);
-      m = Math.floor((past % 3600000) / 60000);
-      s = Math.floor((past % 60000) / 1000);
-      label = 'D+' + d;
-    }
-    cdDays.textContent = String(d);
-    cdHours.textContent = pad2(h);
-    cdMin.textContent = pad2(m);
-    cdSec.textContent = pad2(s);
-    ddayBadge.textContent = label;
-  }
-  updateCountdown();
-  setInterval(updateCountdown, 1000);
 
   /* ---------- 갤러리 (큰 사진 + 60px 썸네일 + 스와이프 + 라이트박스) ---------- */
   var EXTS = ['jpg', 'jpeg', 'png', 'webp', 'JPG', 'PNG'];
@@ -1426,24 +1551,21 @@
     }
   });
 
-  /* ---------- 계좌 아코디언 (신랑측 / 신부측 각각) ---------- */
-  $$('.acct-item').forEach(function (item) {
-    var btn = item.querySelector('.acct-toggle');
-    var panel = item.querySelector('.acct-panel');
-    var heart = item.querySelector('.acct-heart');
-    if (!btn || !panel) return;
+  /* ---------- 계좌 아코디언 (메인 → 신랑/신부 → 인물 → 계좌) ---------- */
+  $$('.acct-main-btn, .acct-toggle').forEach(function (btn) {
+    var panel = document.getElementById(btn.getAttribute('aria-controls'));
+    if (!panel) return;
     btn.addEventListener('click', function () {
       var open = btn.getAttribute('aria-expanded') !== 'true';
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
       panel.style.gridTemplateRows = open ? '1fr' : '0fr';
-      if (heart) heart.textContent = open ? '♥' : '♡';
-      item.classList.toggle('open', open);
     });
   });
 
-  /* ---------- 계좌 복사 ---------- */
+  /* ---------- 계좌 복사 (아이콘 버튼) ---------- */
   $$('.copy-btn').forEach(function (btn) {
-    btn.addEventListener('click', function () {
+    btn.addEventListener('click', function (e) {
+      e.stopPropagation();
       var content = btn.closest ? btn.closest('.acct-content') : null;
       var numEl = content ? content.querySelector('.acct-num') : null;
       var text = numEl ? numEl.textContent.trim() : '';
@@ -1452,13 +1574,11 @@
         return;
       }
       copyText(text).then(function (ok) {
-        if (!ok) { showToast('복사에 실패했어요. 길게 눌러 복사해 주세요'); return; }
+        if (!ok) { showToast('복사에 실패했어요. 잠시 후 다시 시도해 주세요'); return; }
         showToast('계좌번호가 복사됐어요');
-        btn.textContent = '복사됨';
         btn.classList.add('copied');
         clearTimeout(btn._copyTimer);
         btn._copyTimer = setTimeout(function () {
-          btn.textContent = '복사';
           btn.classList.remove('copied');
         }, 1600);
       });
@@ -1490,7 +1610,7 @@
           objectType: 'feed',
           content: {
             title: '박지수 ♥ 이유진',
-            description: '우리 결혼했어요! · 2026년 12월 25일',
+            description: '박지수 ♥ 이유진 · 우리 결혼했어요!',
             imageUrl: SHARE_IMAGE,
             imageWidth: 800,
             imageHeight: 800,
