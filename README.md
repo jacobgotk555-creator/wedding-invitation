@@ -1,17 +1,20 @@
 # 💌 박지수 ♥ 이유진 — 모바일 결혼 알림장
 
 GitHub Pages에 그대로 올리면 바로 열리는 정적 페이지입니다. (빌드·설치 필요 없음)
+블랙 앤 화이트 다크 무드 + 최상단 히어로 영상으로 구성되어 있습니다.
 
 ## 폴더 구성
 
 ```
 wedding-invitation/
 ├── index.html          # 페이지 전체 (HTML + CSS + JS 포함)
+├── hero.mp4            # 최상단 히어로 영상 (720x1280, 6초, 약 1.9MB, 무음)
 ├── .nojekyll           # GitHub Pages에서 Jekyll 처리 건너뛰기
 ├── README.md           # 이 문서 (배포·수정 안내)
 └── images/
     ├── README.md       # 사진 올리는 방법 안내
-    └── (main.jpg, 01.jpg ~ 06.jpg 를 여기에 올리면 바로 표시)
+    ├── poster.jpg      # 히어로 영상 첫 화면 + 카카오톡 공유 썸네일
+    └── (01.jpg ~ 06.jpg 를 여기에 올리면 사진첩에 바로 표시)
 ```
 
 ## 배포 주소 (GitHub Pages)
@@ -26,13 +29,20 @@ wedding-invitation/
 
 ## 카카오톡 미리보기 주소 (설정 완료)
 
-`index.html` 맨 위 head 안의 아래 3곳은 실제 주소로 이미 설정돼 있습니다.
+`index.html` 맨 위 head 안의 아래 값들은 실제 주소로 설정돼 있습니다.
 
 - `og:url` → `https://jacobgotk555-creator.github.io/wedding-invitation/`
-- `og:image` → `https://jacobgotk555-creator.github.io/wedding-invitation/images/main.jpg`
+- `og:image` → `https://jacobgotk555-creator.github.io/wedding-invitation/images/poster.jpg`
 - `twitter:image` → 위와 동일
 
-> 카카오톡에 링크를 붙였을 때 제목·설명·사진(썸네일)이 뜨려면 `images/main.jpg` 사진이 올라가 있어야 합니다.
+> 카카오톡에 링크를 붙였을 때 제목·설명·사진(썸네일)이 뜨려면 `images/poster.jpg` 파일이 올라가 있어야 합니다.
+
+## 히어로 영상 바꾸기
+
+- `hero.mp4` 파일을 교체하면 최상단 영상이 바뀝니다. (세로 9:16, H.264/YUV420P, 25MB 이하 권장, 무음)
+- `<video>` 태그에 `autoplay muted loop playsinline`이 걸려 있어 휴대폰에서도 자동으로 반복 재생됩니다.
+- `images/poster.jpg`는 영상이 로딩되기 전/자동재생이 막혔을 때 보이는 정지 화면이자 카카오톡 썸네일입니다. 영상의 대표 장면으로 함께 바꿔 주세요.
+- 영상 변환 예시: `ffmpeg -i 원본.mp4 -an -c:v libx264 -pix_fmt yuv420p -movflags +faststart hero.mp4`
 
 ## 계좌번호 입력 (마음 전하실 곳)
 
@@ -56,10 +66,12 @@ wedding-invitation/
 
 ## 구현 메모
 
-- **사진 빈 칸 처리**: `images/main.jpg`, `images/01.jpg`~`06.jpg`가 없으면 깨진 이미지 대신
+- **색감**: 딥 블랙/차콜(`#0D0D0F`, `#161619`) + 오프화이트(`#F5F3EE`) + 그레이(`#9E9B95`) + 얇은 헤어라인 보더의 블랙 앤 화이트 다크 무드.
+- **히어로 영상**: `<video poster="images/poster.jpg" autoplay muted loop playsinline>`로 자동 반복 재생. 모션 최소화 설정(`prefers-reduced-motion`) 기기에서는 자동재생하지 않습니다.
+- **사진 빈 칸 처리**: `images/01.jpg`~`06.jpg`가 없으면 깨진 이미지 대신
   "사진을 추가해 주세요" 빈 프레임이 보입니다. 사진이 있으면 자동으로 뜨고, 없으면
   `jpeg → png → webp → JPG → PNG` 확장자까지 자동으로 찾아봅니다.
 - **확대 보기(라이트박스)**: 사진을 누르면 크게 보기. 좌우 버튼·키보드(←/→/Esc)·스와이프 지원.
 - **계좌 아코디언**: "마음 전하실 곳" 버튼을 누르면 펼쳐지고, `[복사]` 버튼 + 완료 토스트.
 - **공유**: `[청첩장 링크 복사]` 버튼, 지원 기기에서는 `[다른 앱으로 공유하기]`(Web Share API)도 표시.
-- **개인정보**: 계좌번호·전화번호·주소· RSVP/오시는 길 없음. (알림장 성격에 맞게 제외)
+- **개인정보**: 계좌번호·전화번호·주소·RSVP/오시는 길 없음. (알림장 성격에 맞게 제외)
