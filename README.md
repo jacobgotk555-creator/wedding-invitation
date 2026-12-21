@@ -13,8 +13,9 @@ wedding-invitation/
 ├── README.md           # 이 문서 (배포·수정 안내)
 ├── images/
 │   ├── README.md       # 사진 올리는 방법 안내
-│   ├── poster.jpg      # 히어로 영상 첫 화면
-│   ├── kakao-card.jpg  # 카카오톡 공유 카드 썸네일 (800×800 정사각)
+│   ├── poster-v2.jpg      # og:image / 히어로 영상 첫 화면 (1200×630)
+│   ├── kakao-card-v2.jpg  # 카카오톡 공유 카드 썸네일 (800×800 정사각)
+│   ├── monogram.png       # 맺음말 투명 모노그램 (360×359, 알파 PNG)
 │   └── (01.jpg ~ 07.jpg 를 여기에 올리면 갤러리에 바로 표시)
 └── music/
     ├── README.md       # 배경음악 올리는 방법 안내
@@ -36,27 +37,27 @@ wedding-invitation/
 `index.html` 맨 위 head 안의 아래 값들은 실제 주소로 설정돼 있습니다.
 
 - `og:url` → `https://jacobgotk555-creator.github.io/wedding-invitation/`
-- `og:image` → `https://jacobgotk555-creator.github.io/wedding-invitation/images/poster.jpg`
+- `og:image` → `https://jacobgotk555-creator.github.io/wedding-invitation/images/poster-v2.jpg`
 - `twitter:image` → 위와 동일
 
-> 카카오톡에 링크를 붙였을 때 제목·설명·사진(썸네일)이 뜨려면 `images/poster.jpg` 파일이 올라가 있어야 합니다.
+> 카카오톡에 링크를 붙였을 때 제목·설명·사진(썸네일)이 뜨려면 `images/poster-v2.jpg` 파일이 올라가 있어야 합니다.
 
 ## 카카오톡 공유 카드 (Kakao JS SDK v2)
 
 - 하단 카카오톡 아이콘 버튼은 Kakao JS SDK v2(`kakao.min.js`)로 카카오톡 공유 카드(feed)를 띄웁니다.
 - JavaScript 키: `a9eecf40a56e163a7657903637444b7b` (카카오 디벨로퍼스 앱 ID `1704899`, `index.html`의 `KAKAO_JS_KEY` 변수)
-- 카드 사진: `images/kakao-card.jpg` (800×800 정사각 JPEG) — 다른 사진으로 바꾸려면 같은 이름으로 교체하세요.
+- 카드 사진: `images/kakao-card-v2.jpg` (800×800 정사각 JPEG) — 사진을 바꾸면 카카오톡 CDN 캐시를 피하도록 파일 이름의 버전(`-v2` → `-v3`)을 올리고 `index.html`의 `SHARE_IMAGE`도 같이 바꿔 주세요.
 - 카드 문구: `박지수♥이유진` / `결혼합니다.` / 버튼 `모바일 알림장 보기` → `https://jacobgotk555-creator.github.io/wedding-invitation/`
 
 ## 페이지 구성 (위에서부터)
 
 1. **히어로** — `hero.mp4` 영상(자동재생·무음·반복, 9:16 온전한 비율 그대로, 각진 블랙 프레임). 하트 효과·이름 캡션 없이 영상 바로 아래에 신랑·신부 부모님 칸이 이어집니다.
 2. **신랑 · 신부** — 두 칸으로 나눠 `신랑 / 박성오 ♥ 김형옥 / 의 차남 박지수` 와 `신부 / 이승희 ♥ 안애경 / 의 장녀 이유진` (`의 차남`, `의 장녀`는 작은 회색).
-3. **인사말** — `결혼합니다.` / (빈 줄) / `요란하지 않게, 저희답게 시작하려합니다.` / `식은 올리지 않기로 했지만, 고마운 분들께 소식만큼은 직접 전하고 싶었습니다.` 글씨는 `clamp(13px, 3.55vw, 15px)`.
-4. **달력** — 맨 위에 작은 글씨 `부부가 된 날`(`clamp(17px, 4.8vw, 19px)`), 그 아래 `2026년 12월`(`clamp(12.5px, 3.6vw, 14px)`) 달력(일~토, 일요일 밝은 포인트). 25일은 작은 하트·흰 사각 박스 없이 흰색 SVG 하트(`#F5F3EE`) 안에 어두운 숫자 `25`가 들어갑니다.
+3. **인사말** — `결혼합니다.` / (빈 줄) / `요란하지 않게, 저희답게 시작하려 합니다.` / `식은 올리지 않기로 했지만, 고마운 분들께 소식만큼은 직접 전하고 싶었습니다.` 글씨는 `clamp(13px, 3.55vw, 15px)`.
+4. **달력** — 맨 위에 작은 글씨 `부부가 되는 날`(`clamp(17px, 4.8vw, 19px)`), 그 아래 `2026년 12월`(`clamp(12.5px, 3.6vw, 14px)`) 달력(일~토, 일요일 밝은 포인트). 25일은 작은 하트·흰 사각 박스 없이 흰색 SVG 하트(`#F5F3EE`) 안에 어두운 숫자 `25`가 들어갑니다.
 5. **갤러리** — 위에 큰 사진(4:5, 각진 모서리, `1px solid rgba(255,255,255,0.22)` 실선 프레임, 좌우 스와이프·화살표) + 아래 60px 정사각 썸네일 7칸(가로 스크롤, 선택된 칸은 화이트 테두리). 사진을 누르면 라이트박스로 크게 보기(캡션 없이 사진만).
-6. **마음 전하실 곳 (3단 아코디언)** — `마음을 전하고 싶다는 분들이 계셔서 / 조심스레 남겨둡니다.` 메인 버튼 → `신랑` / `신부` → 3명씩 인물 버튼(`신랑`, `혼주 부`, `혼주 모` 명칭은 12px 연회색 `#B8BAC0`, 이름은 15px 오프화이트 `#F5F3EE`) → 계좌 플레이스홀더 + 복사 아이콘 버튼. 모든 구분선은 실선.
-7. **맺음말** — `보내 주시는 축하, 오래 기억하겠습니다.` / `저희 두 사람의 결혼 소식을 함께 기뻐해 주셔서 감사합니다.` + 필기체 `Jisu & Youjin` + `신랑 박지수 ♥ 신부 이유진 올림`.
+6. **마음 전하실 곳 (3단 아코디언)** — `마음을 전하고 싶다는 분들이 계셔서 / 조심스럽게 남겨 둡니다.` 메인 버튼 → `신랑` / `신부` → 3명씩 인물 버튼(`신랑`, `혼주 부`, `혼주 모` 명칭은 12px 연회색 `#B8BAC0`, 이름은 15px 오프화이트 `#F5F3EE`) → 계좌 플레이스홀더 + 복사 아이콘 버튼. 모든 구분선은 실선.
+7. **맺음말** — `보내 주시는 축하, 오래 기억하겠습니다.` / `저희 두 사람의 결혼 소식을 함께 기뻐해 주셔서 감사합니다.` + 투명 배경 모노그램 `images/monogram.png` (92px) + `신랑 박지수 ♥ 신부 이유진 올림`.
 8. **공유 (별도 카드)** — 카카오톡 공유 · 링크 복사 아이콘 버튼 2개(다크 모노크롬, 각진 사각 버튼, 글자 없음).
 9. **BGM 버튼** — 화면 아래 가운데 고정된 다크 버튼 `♡ BGM OFF / ♥ BGM ON`.
 10. **저장 방지** — 우클릭·길게 누르기·드래그 차단, 이미지/영상 위 투명 보호 레이어, `@media print { body { display: none !important; } }` 인쇄 차단, `Ctrl/Cmd+P`·`Ctrl/Cmd+S`·`PrintScreen` 키 입력 시 `.screen-guard`로 일시 화면 가림. 단 갤러리 탭·스와이프, 아코디언·복사 버튼은 정상 동작.
@@ -66,7 +67,7 @@ wedding-invitation/
 
 - `hero.mp4` 파일을 교체하면 최상단 영상이 바뀝니다. (세로 9:16, H.264/YUV420P, 25MB 이하 권장, 무음)
 - `<video>` 태그에 `autoplay muted loop playsinline`이 걸려 있어 휴대폰에서도 자동으로 반복 재생됩니다.
-- `images/poster.jpg`는 영상이 로딩되기 전/자동재생이 막혔을 때 보이는 정지 화면입니다. 영상의 대표 장면으로 함께 바꿔 주세요.
+- `images/poster-v2.jpg`는 영상이 로딩되기 전/자동재생이 막혔을 때 보이는 정지 화면입니다. 영상의 대표 장면으로 함께 바꿔 주세요.
 - 영상 변환 예시: `ffmpeg -i 원본.mp4 -an -c:v libx264 -pix_fmt yuv420p -movflags +faststart hero.mp4`
 
 ## 갤러리 사진 넣기
@@ -108,7 +109,7 @@ wedding-invitation/
 - 신랑·신부 이름/부모님: `<div class="card family-card">`
 - 인사말: `<div class="card greeting-card">` 안의 문단
 - 달력 제목·날짜: `.cal-title`, `.cal-head`
-- 맺음말: `.closing-msg`, `.closing-script`, `.closing-sign`
+- 맺음말: `.closing-msg`, `.closing-monogram`, `.closing-sign`
 - 카카오톡 공유 제목/설명: head 안의 `og:title`, `og:description`
 
 ## 구현 메모
