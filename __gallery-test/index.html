@@ -1256,7 +1256,12 @@
     probe.onload = function () {
       slots[idx].src = slots[idx].base + '.' + EXTS[extIdx];
       slots[idx].loaded = true;
-      if (!userPicked && !slots[current].loaded) current = idx;
+      // 처음 열었을 때: 사용자가 아직 고르지 않았다면 번호가 가장 앞선 사진을 보여줌
+      if (!userPicked) {
+        for (var k = 0; k < SLOT_COUNT; k++) {
+          if (slots[k].loaded) { current = k; break; }
+        }
+      }
       renderStage();
       renderThumbs();
       updateArrows();
