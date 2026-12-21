@@ -25,11 +25,13 @@
 
 ## GitHub 웹에서 올리는 법
 
-1. GitHub 저장소에서 `wedding-invitation/images` 폴더로 들어갑니다.
-2. 오른쪽 위 **Add file → Upload files**를 누릅니다.
-3. 휴대폰(또는 PC)에서 사진을 골라 올립니다. 파일 이름이 위 표와 같은지 확인해 주세요.
-4. 아래 **Commit changes**를 누릅니다.
-5. 1~2분 뒤 청첩장을 새로고침하면 사진이 나타납니다.
+1. GitHub 저장소(`jacobgotk555-creator/wedding-invitation`)에 들어갑니다.
+2. 왼쪽 위 브랜치가 **`main`**으로 돼 있으면 **`gh-pages`**로 바꿉니다. (사진은 `gh-pages` 브랜치에 올려야 사이트에 뜹니다.)
+3. `images` 폴더로 들어갑니다.
+4. 오른쪽 위 **Add file → Upload files**를 누릅니다.
+5. 휴대폰(또는 PC)에서 사진을 골라 올립니다. 파일 이름이 위 표와 같은지 확인해 주세요.
+6. 아래 **Commit changes**를 누릅니다.
+7. 1~2분 뒤 청첩장(`https://jacobgotk555-creator.github.io/wedding-invitation/`)을 새로고침하면 사진이 나타납니다.
 
 > 💡 팁: 사진 이름이 `KakaoTalk_20261225_123456.jpg`처럼 다르면,
 > 올리기 전에 파일 이름을 `01.jpg`처럼 바꿔 주면 돼요.

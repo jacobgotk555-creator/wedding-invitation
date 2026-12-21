@@ -16,11 +16,13 @@ wedding-invitation/
 
 ## 배포 주소 (GitHub Pages)
 
-- 저장소: `https://github.com/jacobgotk555-creator/wedding-invitation` (**Public**)
 - 청첩장: `https://jacobgotk555-creator.github.io/wedding-invitation/`
-- 배포 설정: `main` 브랜치 / `/ (root)` 에서 자동 배포
+- 저장소: `https://github.com/jacobgotk555-creator/wedding-invitation` (**Public**)
+- 배포 브랜치: **`gh-pages`** / `/ (root)` — GitHub Pages가 이 브랜치를 보고 배포합니다.
+- `main` 브랜치에는 같은 내용의 원본 사본이 있습니다. (사이트에는 반영되지 않음)
 
-수정 후에는 `main` 브랜치에 커밋·푸시하면 1~2분 안에 자동 반영됩니다.
+> ✏️ 수정할 때: GitHub 웹에서 저장소에 들어가 왼쪽 위 브랜치를 **`gh-pages`**로 바꾼 뒤 파일을 고치거나 올리면 1~2분 안에 사이트에 반영됩니다.
+> (`main`만 고치면 사이트에 반영되지 않아요.)
 
 ## 카카오톡 미리보기 주소 (설정 완료)
 
