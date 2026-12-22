@@ -185,18 +185,18 @@
   }
   .cover-florals-left {
     z-index: 0;
-    left: -27%;
-    top: 47%;
-    width: 56%;
+    left: -29%;
+    top: 46%;
+    width: 60%;
     transform: rotate(-8deg);
     transform-origin: 62% 48%;
     opacity: .96;
   }
   .cover-florals-right {
     z-index: 0;
-    right: -16%;
-    top: 48%;
-    width: 23%;
+    right: -17%;
+    top: 46%;
+    width: 25%;
     transform: rotate(22deg);
     transform-origin: 30% 50%;
     opacity: .92;
@@ -388,14 +388,14 @@
     width: 100%;
     max-width: 800px;
     margin: 0 auto;
-    padding: 0 18px;
+    padding: 62px 18px 0;
   }
 
   /* 열린 봉투 */
   .open-env-wrap {
     position: relative;
     width: min(84vw, 450px);
-    margin: 58px auto 0;
+    margin: 0 auto;
   }
   .open-floral-left,
   .open-floral-right,
@@ -407,18 +407,18 @@
   }
   .open-floral-left {
     z-index: 1;
-    left: -27%;
-    top: 42%;
-    width: 58%;
+    left: -29%;
+    top: 41%;
+    width: 60%;
     transform: rotate(-6deg);
     transform-origin: 65% 50%;
     opacity: .96;
   }
   .open-floral-right {
     z-index: 1;
-    right: -16%;
-    top: 45%;
-    width: 24%;
+    right: -17%;
+    top: 44%;
+    width: 25%;
     transform: rotate(22deg);
     transform-origin: 30% 50%;
     opacity: .92;
@@ -434,6 +434,7 @@
   .open-env { position: relative; z-index: 2; width: 100%; }
   .open-env-svg { display: block; width: 100%; height: auto; overflow: visible; }
   .open-env-svg .seal-mono { filter: brightness(.58) sepia(.35) saturate(.85) drop-shadow(0 1px 1px rgba(55, 35, 12, .5)); }
+  .open-env-svg .liner-img { filter: brightness(1.14) contrast(.82) sepia(.14) saturate(.8); }
   .open-env-title {
     position: absolute;
     left: 50%;
@@ -446,11 +447,11 @@
     transform: translate(-50%, -50%);
     font-family: var(--serif-en);
     font-weight: 500;
-    font-size: clamp(24px, 5.6vw, 34px);
+    font-size: clamp(22px, 5.4vw, 34px);
     line-height: 1.07;
     letter-spacing: .015em;
     color: #FAF5EC;
-    text-shadow: 0 2px 10px rgba(32, 18, 12, .62), 0 1px 2px rgba(32, 18, 12, .55);
+    text-shadow: 0 2px 14px rgba(28, 16, 10, .72), 0 1px 3px rgba(28, 16, 10, .65);
     white-space: nowrap;
     pointer-events: none;
   }
@@ -538,7 +539,7 @@
     margin: 0;
     font-family: var(--sans-en);
     font-weight: 400;
-    font-size: clamp(7.5px, 1.6vw, 10px);
+    font-size: clamp(7px, 1.4vw, 9.5px);
     letter-spacing: .22em;
     text-indent: .22em;
     line-height: 1.95;
@@ -551,7 +552,7 @@
     align-items: center;
     font-family: var(--serif-en);
     font-weight: 300;
-    font-size: clamp(34px, 6.8vw, 56px);
+    font-size: clamp(26px, 5.8vw, 44px);
     line-height: 1.04;
     letter-spacing: .005em;
     color: #4A3429;
@@ -593,13 +594,13 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    margin-top: 8.5%;
+    margin-top: 7.5%;
     text-align: center;
   }
   .date-day {
     font-family: var(--serif-en);
     font-weight: 300;
-    font-size: clamp(58px, 11.5vw, 96px);
+    font-size: clamp(38px, 8.4vw, 64px);
     line-height: .86;
     letter-spacing: -.02em;
     color: #F1E8DC;
@@ -608,7 +609,7 @@
     margin-top: 2px;
     font-family: var(--serif-en);
     font-weight: 300;
-    font-size: clamp(27px, 5.2vw, 43px);
+    font-size: clamp(20px, 4.2vw, 33px);
     line-height: 1.1;
     letter-spacing: .01em;
     color: #EFE6DA;
@@ -617,7 +618,7 @@
     margin-top: 9px;
     font-family: var(--sans-en);
     font-weight: 300;
-    font-size: clamp(8.5px, 1.85vw, 11.5px);
+    font-size: clamp(7.5px, 1.5vw, 10px);
     letter-spacing: .34em;
     text-indent: .34em;
     color: #D6C5B2;
@@ -635,7 +636,7 @@
     position: absolute;
     z-index: 3;
     left: 50%;
-    top: 53%;
+    top: 55%;
     width: 33%;
     aspect-ratio: 1.55 / 1;
     transform: translate(-50%, -50%);
@@ -680,7 +681,7 @@
     text-align: center;
     font-family: var(--sans-en);
     font-weight: 400;
-    font-size: clamp(6.8px, 1.45vw, 9.5px);
+    font-size: clamp(6.5px, 1.35vw, 8.5px);
     letter-spacing: .18em;
     line-height: 1.8;
     color: #CDBBA8;
@@ -695,11 +696,11 @@
   .details-flowers {
     position: absolute;
     z-index: 0;
-    top: -15%;
-    right: -12%;
-    width: 58%;
+    top: -24%;
+    right: -16%;
+    width: 62%;
     height: auto;
-    transform: rotate(10deg);
+    transform: rotate(16deg);
     mix-blend-mode: multiply;
     pointer-events: none;
     opacity: .95;
@@ -729,7 +730,7 @@
     transform: translate(-50%, -50%);
     font-family: var(--serif-en);
     font-weight: 400;
-    font-size: clamp(29px, 5.5vw, 46px);
+    font-size: clamp(24px, 5.0vw, 40px);
     line-height: 1;
     letter-spacing: .02em;
     color: var(--ink);
@@ -742,7 +743,7 @@
     transform: translate(-50%, -50%);
     font-family: var(--sans-en);
     font-weight: 400;
-    font-size: clamp(7px, 1.45vw, 9.5px);
+    font-size: clamp(6.5px, 1.35vw, 8.5px);
     letter-spacing: .24em;
     text-indent: .24em;
     color: #6C5648;
@@ -801,9 +802,9 @@
     text-align: center;
     text-shadow: 0 1px 2px rgba(74, 48, 28, .38);
   }
-  .med-kindly { font-size: clamp(14px, 2.7vw, 22px); font-weight: 400; margin-bottom: 4px; }
-  .med-main { font-size: clamp(32px, 6.2vw, 53px); font-weight: 300; letter-spacing: .01em; }
-  .med-here { font-size: clamp(14px, 2.7vw, 22px); font-weight: 400; margin-top: 5px; }
+  .med-kindly { font-size: clamp(12px, 2.3vw, 18px); font-weight: 400; margin-bottom: 4px; }
+  .med-main { font-size: clamp(24px, 5.0vw, 42px); font-weight: 300; letter-spacing: .01em; }
+  .med-here { font-size: clamp(12px, 2.3vw, 18px); font-weight: 400; margin-top: 5px; }
 
   /* 5. 기울어진 폴라로이드 2장 */
   .collage-polaroids {
@@ -890,7 +891,7 @@
   .pol-cap-small {
     font-family: var(--sans-en);
     font-weight: 400;
-    font-size: clamp(7px, 1.45vw, 9px);
+    font-size: clamp(6.5px, 1.3vw, 8.5px);
     letter-spacing: .22em;
     text-indent: .22em;
     color: #5F4B3F;
@@ -899,7 +900,7 @@
     padding-bottom: 4px;
     font-family: var(--serif-en);
     font-weight: 300;
-    font-size: clamp(24px, 4.6vw, 36px);
+    font-size: clamp(18px, 3.8vw, 30px);
     line-height: 1;
     letter-spacing: .01em;
     color: var(--ink);
@@ -1547,21 +1548,21 @@
      RESPONSIVE
      ============================================================ */
   @media (max-width: 480px) {
-    .home-inner { padding: 0 12px; }
-    .open-env-wrap { width: min(81vw, 390px); margin-top: 58px; }
+    .home-inner { padding: 58px 12px 0; }
+    .open-env-wrap { width: min(81vw, 390px); }
     .collage { column-gap: 8px; row-gap: 26px; }
     .wave-card-shadow { width: 100%; }
     .date-card { width: 94%; margin-top: 10px; }
     .details-wrap { width: 100%; }
     .medallion-btn { width: 92%; margin-top: 12%; }
     .wave-card-inner { padding: 11% 6% 12%; }
-    .details-florals { top: -13%; right: -14%; width: 60%; }
+    .details-florals { top: -20%; right: -14%; width: 64%; }
     .home-footer { margin-top: 34px; }
     .subview-inner { padding: 70px 14px 56px; }
     .calendar-detail { padding: 24px 8px 20px; }
   }
   @media (min-width: 900px) {
-    .open-env-wrap { margin-top: 62px; }
+    .home-inner { padding-top: 66px; }
   }
   @media (prefers-reduced-motion: reduce) {
     *, *::before, *::after {
@@ -1638,6 +1639,11 @@
               <stop offset="34%" stop-color="#2B1A15" stop-opacity="0"/>
               <stop offset="100%" stop-color="#2B1A15" stop-opacity=".26"/>
             </linearGradient>
+            <radialGradient id="textScrim" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#2B1A15" stop-opacity=".42"/>
+              <stop offset="65%" stop-color="#2B1A15" stop-opacity=".16"/>
+              <stop offset="100%" stop-color="#2B1A15" stop-opacity="0"/>
+            </radialGradient>
             <linearGradient id="pocketShade" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stop-color="#1E110D" stop-opacity=".04"/>
               <stop offset="55%" stop-color="#1E110D" stop-opacity=".18"/>
@@ -1656,7 +1662,8 @@
 
           <!-- 빈티지 정원 분수 에칭 속지 -->
           <g clip-path="url(#flapLinerClip)">
-            <image href="images/mocha/envelope-liner.jpg" x="0" y="0" width="500" height="360" preserveAspectRatio="xMidYMid slice"/>
+            <image class="liner-img" href="images/mocha/envelope-liner.jpg" x="0" y="0" width="500" height="360" preserveAspectRatio="xMidYMid slice"/>
+            <ellipse cx="250" cy="196" rx="128" ry="64" fill="url(#textScrim)"/>
             <rect x="0" y="0" width="500" height="360" fill="url(#linerShade)"/>
           </g>
 
@@ -1716,10 +1723,10 @@
       <div class="collage-col collage-right">
         <div class="date-card">
           <svg class="date-twine" viewBox="0 0 400 460" preserveAspectRatio="none" aria-hidden="true">
-            <path d="M 0 214 L 146 232 M 400 214 L 254 232" fill="none" stroke="#1E110D" stroke-opacity=".45" stroke-width="3" transform="translate(0 2)"/>
-            <path d="M 0 276 L 146 254 M 400 276 L 254 254" fill="none" stroke="#1E110D" stroke-opacity=".45" stroke-width="3" transform="translate(0 2)"/>
-            <path d="M 0 214 L 146 232 M 400 214 L 254 232" fill="none" stroke="#E7DCC8" stroke-width="2.2" stroke-linecap="round"/>
-            <path d="M 0 276 L 146 254 M 400 276 L 254 254" fill="none" stroke="#E7DCC8" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M 0 218 L 146 242 M 400 218 L 254 242" fill="none" stroke="#1E110D" stroke-opacity=".45" stroke-width="3" transform="translate(0 2)"/>
+            <path d="M 0 288 L 146 264 M 400 288 L 254 264" fill="none" stroke="#1E110D" stroke-opacity=".45" stroke-width="3" transform="translate(0 2)"/>
+            <path d="M 0 218 L 146 242 M 400 218 L 254 242" fill="none" stroke="#E7DCC8" stroke-width="2.2" stroke-linecap="round"/>
+            <path d="M 0 288 L 146 264 M 400 288 L 254 264" fill="none" stroke="#E7DCC8" stroke-width="2.2" stroke-linecap="round"/>
           </svg>
           <div class="date-top">
             <span class="date-day">25</span>
