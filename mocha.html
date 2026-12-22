@@ -970,27 +970,32 @@
     top: calc(17px + env(safe-area-inset-top));
     left: 14px;
     z-index: 160;
-    padding: 8px 10px;
-    border: 0;
-    background: transparent;
-    color: #5A4539;
+    padding: 8px 14px;
+    border: 1px solid rgba(58, 38, 32, .22);
+    border-radius: 999px;
+    background: rgba(236, 231, 225, .82);
+    color: var(--ink);
     font-family: var(--sans-en);
     font-weight: 400;
-    font-size: 10.5px;
-    letter-spacing: .18em;
-    line-height: 1.4;
+    font-size: 9.5px;
+    letter-spacing: .16em;
+    line-height: 1.3;
+    white-space: nowrap;
     cursor: pointer;
-    text-shadow: 0 1px 8px rgba(236, 231, 225, .85);
-    transition: opacity .2s ease, color .2s ease;
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 12px rgba(45, 28, 20, .12);
+    transition: background .2s ease, border-color .2s ease, transform .12s ease;
   }
-  .back-btn:hover { color: var(--mocha-deep); opacity: .85; }
+  .back-btn:hover { background: rgba(236, 231, 225, .98); border-color: rgba(58, 38, 32, .45); }
+  .back-btn:active { transform: scale(.96); }
   .back-btn:focus-visible { outline: 1px dashed rgba(93, 72, 60, .6); outline-offset: 2px; }
 
   .bgm-btn {
     position: fixed;
     top: calc(17px + env(safe-area-inset-top));
     right: 14px;
-    z-index: 160;
+    z-index: 210;
     padding: 8px 14px;
     border: 1px solid rgba(58, 38, 32, .26);
     border-radius: 999px;
