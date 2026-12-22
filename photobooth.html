@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://jacobgotk555-creator.github.io/wedding-invitation/images/poster-v2.jpg">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='38' cy='58' r='24' fill='none' stroke='%233A2620' stroke-width='6'/%3E%3Ccircle cx='62' cy='58' r='24' fill='none' stroke='%239C8156' stroke-width='6'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="images/photobooth/champagne-frame.png?v=3">
+<link rel="preload" as="image" href="images/photobooth/champagne-frame.png?v=4">
 <link rel="preload" as="image" href="images/photobooth/ruffle-oval.png?v=3">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -120,57 +120,60 @@
   .cover-view.is-hidden { display: none; }
 
   .cover-inner {
+    /* 레퍼런스(첨부 사진·원본) 비율: 프레임 높이 ≈ 뷰포트 높이의 55% */
+    --cover-w: max(150px, min(72vw, 300px, 27vh));
     min-height: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
-    justify-content: center;
+    justify-content: flex-start;
     width: 100%;
-    max-width: 440px;
+    max-width: 520px;
     margin: 0 auto;
-    padding: 28px 16px 32px;
+    padding: 24px 16px 28px;
     text-align: center;
     cursor: pointer;
     outline: none;
   }
   .cover-inner:focus-visible .cover-cta { outline: 1px dashed rgba(96, 88, 63, .6); outline-offset: 6px; }
 
-  .cover-head { transition: opacity .5s ease, transform .6s ease; }
+  .cover-head { margin-top: auto; transition: opacity .5s ease, transform .6s ease; }
   .cover-kicker {
-    margin: 0 0 4px;
+    margin: 0 0 calc(var(--cover-w) * .02);
     font-family: var(--sans-en);
     font-weight: 500;
-    font-size: 13px;
-    letter-spacing: .18em;
+    font-size: calc(var(--cover-w) * .054);
+    letter-spacing: .16em;
+    text-indent: .16em;
     text-transform: uppercase;
-    color: #60583F;
+    color: #6B6250;
     line-height: 1.2;
   }
   .cover-names {
-    margin: 0 0 10px;
-    font-family: var(--serif-en);
-    font-weight: 600;
-    font-size: clamp(32px, 8.6vw, 48px);
-    line-height: 1.15;
-    letter-spacing: 0;
-    color: #60583F;
+    margin: 0 0 calc(var(--cover-w) * .18);
+    font-family: var(--sans-en);
+    font-weight: 400;
+    font-size: calc(var(--cover-w) * .195);
+    line-height: 1.12;
+    letter-spacing: .005em;
+    color: #625A3A;
   }
-  .cover-names .amp { font-family: var(--serif-en); font-style: normal; font-weight: 600; margin: 0 .04em; }
+  .cover-names .amp { font-family: var(--sans-en); font-style: normal; font-weight: 400; margin: 0 .02em; }
 
   .cover-stage {
     position: relative;
-    width: min(84vw, 300px);
+    width: var(--cover-w);
     aspect-ratio: 300 / 685;
     margin: 0 auto;
     transition: transform .9s cubic-bezier(.3, .7, .3, 1);
   }
   .cover-stage > * { position: absolute; }
 
-  /* 프레임 뒤 꼭대기에 걸린 아이보리 새틴 보우 */
+  /* 프레임 뒤 꼭대기에 걸린 아이보리 새틴 보우 (프레임 폭의 약 42%) */
   .cover-bow {
-    top: -2.2%;
+    top: -5.5%;
     left: 50%;
-    width: 76%;
+    width: 72%;
     height: auto;
     transform: translateX(-50%);
     z-index: 1;
@@ -195,13 +198,14 @@
     filter: drop-shadow(0 18px 26px rgba(96, 82, 56, .26)) drop-shadow(0 4px 8px rgba(96, 82, 56, .16));
   }
 
-  /* 슬롯 바로 아래부터 열린 출력 창 (프레임 안쪽 너비를 꽉 채움) */
+  /* 슬롯 입구(검은 가로 틈, 프레임 폭의 44.4%)와 같은 폭 · 바로 아래에서 스트립이 나옴
+     -> 4컷 전체 + 하단 흰 여백이 프레임 안쪽에 한 컷도 잘리지 않고 들어감 */
   .cover-slot-mask {
     position: absolute;
-    top: 19.4%;
-    left: 50%;
-    width: 63%;
-    height: 73%;
+    top: 17.0%;
+    left: 47.9%;
+    width: 44.4%;
+    height: 60.9%;
     transform: translateX(-50%);
     overflow: hidden;
     z-index: 3;
@@ -215,7 +219,7 @@
     left: 50%;
     width: 100%;
     background: #ffffff;
-    padding: 5% 5.5% 7% 5.5%;
+    padding: 5% 5.5% 8% 5.5%;
     box-shadow: 0 6px 18px rgba(40, 32, 20, .25);
     transform: translate(-50%, -102%) rotate(0deg);
   }
@@ -233,22 +237,22 @@
   .cover-view.is-opening .cover-cta { opacity: 0; transform: translateY(8px); }
 
   .cover-cta {
-    margin: 10px 0 0;
+    margin: calc(var(--cover-w) * .246) 0 auto;
     padding: 12px 28px;
     min-height: 44px;
     background: transparent;
     border: none;
     font-family: var(--sans-en);
     font-weight: 500;
-    font-size: 13px;
-    letter-spacing: .2em;
-    text-indent: .2em;
+    font-size: calc(var(--cover-w) * .05);
+    letter-spacing: .24em;
+    text-indent: .24em;
     text-transform: uppercase;
-    color: #60583F;
+    color: #6B6455;
     line-height: 1.4;
     transition: opacity .45s ease, transform .5s ease, letter-spacing .35s ease, color .2s ease;
   }
-  .cover-view .cover-inner:hover .cover-cta { color: #3F3A2A; letter-spacing: .25em; }
+  .cover-view .cover-inner:hover .cover-cta { color: #3F3A2A; letter-spacing: .28em; }
 
   /* ============================================================
      VIEW 1 — IVORY SAVE THE DATE HOME
@@ -313,36 +317,37 @@
   }
   .p2-save-text {
     position: absolute;
-    left: 145px;
-    top: 230px;
+    left: 211px;
+    top: 290px;
     color: #5B5232;
     font-family: var(--serif-en);
     font-weight: 500;
     line-height: .94;
     transform: rotate(-10deg);
   }
-  .p2-save-text .t-save { display: block; font-size: 98px; letter-spacing: -.01em; }
-  .p2-save-text .t-row { display: flex; align-items: baseline; gap: 8px; margin-top: -10px; margin-left: 52px; }
-  .p2-save-text .t-the { font-size: 56px; transform: translateY(-20px); }
-  .p2-save-text .t-date { font-size: 102px; letter-spacing: -.01em; }
+  .p2-save-text .t-save { display: block; font-size: 67px; letter-spacing: -.01em; }
+  .p2-save-text .t-row { display: flex; align-items: baseline; gap: 5px; margin-top: -7px; margin-left: 35px; }
+  .p2-save-text .t-the { font-size: 38px; transform: translateY(-14px); }
+  .p2-save-text .t-date { font-size: 69px; letter-spacing: -.01em; }
   .p2-date-nums {
     display: block;
     font-family: var(--serif-en);
     font-weight: 500;
-    font-size: 62px;
+    font-size: 42px;
     letter-spacing: .04em;
-    margin-top: 26px;
-    margin-left: 18px;
+    margin-top: 18px;
+    margin-left: 12px;
     color: #5B5232;
     white-space: nowrap;
   }
 
-  /* 오른쪽에 살짝 기울어져 겹친 4컷 사진 스트립 (클릭 → Gallery) */
+  /* 오른쪽에 살짝 기울어져 겹친 4컷 사진 스트립 (클릭 → Gallery) — 1페이지와 같은 strip-4cut.jpg
+     하단 컷이 로켓/카드에 과하게 가리지 않도록 폭·높이·위치를 1:1 비율(683:2048) 그대로 다듬음 */
   .p2-strip-group {
     left: 512px;
-    top: 245px;
-    width: 300px;
-    height: 920px;
+    top: 235px;
+    width: 285px;
+    height: 855px;
     padding: 0;
     border: 0;
     background: none;
@@ -436,23 +441,24 @@
     filter: drop-shadow(0 8px 10px rgba(96, 82, 56, .16));
   }
 
-  /* 세이지 그린 새틴 리본 — 레코드판 → 프릴 액자 → 4컷 스트립을 대각선으로 가로지름 */
+  /* 세이지 그린 새틴 리본 — 레코드판 아래로 들어가고 4컷 스트립을 대각선으로 가로질러 하트 로켓 고리에 걸림
+     (양 끝: 시작은 레코드판 뒤, 끝은 로켓 뒤에 숨음 · 날짜 글씨를 가리지 않음) */
   .p2-ribbon {
-    left: 221px;
-    top: 661px;
-    width: 560px;
+    left: 94px;
+    top: 598px;
+    width: 480px;
     height: auto;
     z-index: 5;
-    transform: rotate(75deg);
+    transform: rotate(60.4deg);
     pointer-events: none;
     filter: drop-shadow(0 6px 8px rgba(96, 82, 56, .20));
   }
 
   /* 열린 골드 하트 로켓 (왼쪽 하트 J · 오른쪽 하트 Y) */
   .p2-locket-wrap {
-    left: 272px;
-    top: 858px;
-    width: 400px;
+    left: 232px;
+    top: 864px;
+    width: 364px;
     height: auto;
     z-index: 7;
     pointer-events: none;
@@ -468,13 +474,14 @@
     position: absolute;
     font-family: var(--serif-en);
     font-weight: 500;
-    font-size: 80px;
+    font-size: 74px;
     line-height: 1;
     color: #7e7556;
     z-index: 3;
   }
-  .p2-locket-letter.r { left: 27.0%; top: 53.0%; transform: translate(-50%, -50%) rotate(-10deg); }
-  .p2-locket-letter.c { left: 75.0%; top: 41.0%; transform: translate(-50%, -50%) rotate(8deg); }
+  /* 쿠션 중심(좌 25.9% · 우 74.1%, 상하 55.0%)에 정대칭 배치 */
+  .p2-locket-letter.r { left: 25.9%; top: 55.0%; transform: translate(-50%, -50%) rotate(-8deg); }
+  .p2-locket-letter.c { left: 74.1%; top: 55.0%; transform: translate(-50%, -50%) rotate(8deg); }
 
   /* 중단: 안개꽃 + Love Story 폴라로이드 + Details 양각 카드 + 금색 키 태그 */
   .p2-mid-row {
@@ -569,9 +576,9 @@
   .p3-details-card:hover .p3-details-bg { transform: translateY(-4px); box-shadow: 0 20px 30px rgba(70, 58, 40, .26), 0 4px 8px rgba(70, 58, 40, .16); }
   .p3-details-tag {
     position: absolute;
-    right: 24px;
-    top: 30px;
-    width: 120px;
+    right: 92px;
+    top: -20px;
+    width: 112px;
     height: auto;
     z-index: 3;
     transform: rotate(-4deg);
@@ -579,9 +586,9 @@
   }
   .p3-details-text {
     position: absolute;
-    left: 34px;
-    top: 122px;
-    width: 280px;
+    left: 26px;
+    top: 112px;
+    width: 272px;
     text-align: center;
     z-index: 4;
     color: #5B5232;
@@ -590,16 +597,16 @@
     display: block;
     font-family: var(--sans-en);
     font-weight: 500;
-    font-size: 19px;
+    font-size: 18px;
     letter-spacing: .08em;
     text-transform: uppercase;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
   }
   .p3-details-text .big-word {
     display: block;
     font-family: var(--serif-en);
     font-weight: 500;
-    font-size: 80px;
+    font-size: 74px;
     line-height: 1;
   }
 
@@ -712,7 +719,7 @@
     left: 0;
     right: 0;
     top: 50%;
-    transform: translateY(-52%) rotate(-4.5deg);
+    transform: translateY(-56%) rotate(-4.5deg);
     text-align: center;
     z-index: 3;
     color: #5B5232;
@@ -722,12 +729,12 @@
     display: block;
     font-family: var(--serif-en);
     font-weight: 500;
-    font-size: 68px;
+    font-size: 62px;
     line-height: 1.02;
   }
   .p3-rsvp-text .click-here {
     display: block;
-    margin-top: 58px;
+    margin-top: 52px;
     font-family: var(--sans-en);
     font-weight: 500;
     font-size: 18px;
@@ -1456,8 +1463,7 @@
   @media (max-width: 480px) {
     .subview-inner { padding: 70px 14px 56px; }
     .calendar-detail { padding: 24px 8px 20px; }
-    .cover-stage { width: min(84vw, 280px); }
-    .cover-inner { padding-left: 12px; padding-right: 12px; }
+    .cover-inner { --cover-w: max(140px, min(84vw, 300px, 27vh)); padding-left: 12px; padding-right: 12px; }
     .back-btn, .bgm-btn { font-size: 8.5px; padding: 7px 11px; }
   }
   @media (prefers-reduced-motion: reduce) {
@@ -1483,12 +1489,12 @@
     </div>
 
     <div class="cover-stage">
-      <img class="cover-bow" src="images/photobooth/satin-bow.png?v=3" alt="" aria-hidden="true" draggable="false">
+      <img class="cover-bow" src="images/photobooth/satin-bow.png?v=4" alt="" aria-hidden="true" draggable="false">
       <div class="cover-frame-wrap">
-        <img class="cover-frame-img" src="images/photobooth/champagne-frame.png?v=3" alt="" aria-hidden="true" draggable="false">
+        <img class="cover-frame-img" src="images/photobooth/champagne-frame.png?v=4" alt="" aria-hidden="true" draggable="false">
         <div class="cover-slot-mask">
           <div class="cover-strip drop" id="coverStrip">
-            <img src="images/photobooth/strip-4cut.jpg?v=3" alt="박지수와 이유진의 네 컷 포토부스 사진" draggable="false">
+            <img src="images/photobooth/strip-4cut.jpg?v=4" alt="박지수와 이유진의 네 컷 포토부스 사진" draggable="false">
           </div>
         </div>
       </div>
@@ -1521,7 +1527,7 @@
 
         <!-- 오른쪽에 기울어져 겹친 4컷 사진 스트립 (클릭 시 Gallery) -->
         <button class="abs p2-strip-group" id="openGalleryStrip" type="button" aria-label="포토부스 네 컷 사진 보기">
-          <img src="images/photobooth/strip-4cut.jpg?v=3" alt="네 컷 포토부스 사진" draggable="false">
+          <img src="images/photobooth/strip-4cut.jpg?v=4" alt="네 컷 포토부스 사진" draggable="false">
         </button>
 
         <!-- 골드 레코드판 (프릴 액자 왼쪽 테두리 위에 겹침 · TAP TO PLAY) -->
