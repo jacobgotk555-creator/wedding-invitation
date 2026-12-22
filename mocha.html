@@ -126,6 +126,7 @@
     content: "";
     position: absolute;
     inset: 0;
+    z-index: -1;
     background: radial-gradient(75% 60% at 50% 46%, rgba(255, 252, 247, .28) 0%, rgba(255, 252, 247, 0) 60%, rgba(58, 38, 32, .06) 100%);
     pointer-events: none;
   }
@@ -135,7 +136,6 @@
 
   .cover-inner {
     position: relative;
-    z-index: 2;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -173,8 +173,6 @@
     position: relative;
     width: min(78vw, 430px);
     margin-top: clamp(28px, 5.5vh, 56px);
-    perspective: 1500px;
-    -webkit-perspective: 1500px;
     transition: transform .85s cubic-bezier(.3, .7, .3, 1);
   }
   .cover-florals-left,
@@ -208,9 +206,19 @@
     z-index: 2;
     width: 100%;
     aspect-ratio: 1.46 / 1;
+    perspective: 1500px;
+    -webkit-perspective: 1500px;
     transform-style: preserve-3d;
     -webkit-transform-style: preserve-3d;
     transition: transform .7s cubic-bezier(.3, .7, .3, 1);
+  }
+  .cover-seams {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
   }
   .cover-env-base {
     position: absolute;
@@ -239,17 +247,17 @@
   .cover-fold-l {
     -webkit-clip-path: polygon(0 0, 52% 62%, 0 100%);
     clip-path: polygon(0 0, 52% 62%, 0 100%);
-    background: linear-gradient(100deg, rgba(255, 255, 255, .045), rgba(0, 0, 0, .13));
+    background: linear-gradient(115deg, rgba(255, 244, 230, .11) 0%, rgba(18, 10, 6, .2) 100%);
   }
   .cover-fold-r {
     -webkit-clip-path: polygon(100% 0, 48% 62%, 100% 100%);
     clip-path: polygon(100% 0, 48% 62%, 100% 100%);
-    background: linear-gradient(262deg, rgba(255, 255, 255, .05), rgba(0, 0, 0, .16));
+    background: linear-gradient(248deg, rgba(255, 244, 230, .09) 0%, rgba(18, 10, 6, .24) 100%);
   }
   .cover-fold-b {
     -webkit-clip-path: polygon(0 100%, 50% 62%, 100% 100%);
     clip-path: polygon(0 100%, 50% 62%, 100% 100%);
-    background: linear-gradient(180deg, rgba(255, 255, 255, .05) 0%, rgba(0, 0, 0, .2) 100%);
+    background: linear-gradient(180deg, rgba(255, 244, 230, .07) 0%, rgba(14, 8, 5, .3) 100%);
   }
   .cover-flap {
     position: absolute;
@@ -275,9 +283,9 @@
   }
   .cover-flap-face {
     background:
-      linear-gradient(180deg, rgba(255, 255, 255, .06) 0%, rgba(0, 0, 0, .05) 100%),
+      linear-gradient(180deg, rgba(255, 246, 232, .12) 0%, rgba(255, 246, 232, .04) 48%, rgba(14, 8, 4, .28) 100%),
       url("images/mocha/linen-mocha.jpg") center / cover no-repeat;
-    filter: drop-shadow(0 4px 4px rgba(22, 12, 8, .45));
+    filter: drop-shadow(0 4px 4px rgba(16, 9, 5, .6));
   }
   .cover-flap-back {
     transform: rotateY(180deg);
@@ -450,7 +458,6 @@
   /* 콜라주 */
   .collage {
     position: relative;
-    z-index: 5;
     display: grid;
     grid-template-columns: 1fr 1fr;
     column-gap: 14px;
@@ -466,16 +473,16 @@
   .collage-right { align-items: flex-start; }
 
   .home-view.is-active .collage > * {
-    animation: riseIn .95s cubic-bezier(.22, .61, .36, 1) both;
+    animation: fadeInCollage 1.05s ease backwards;
   }
-  .home-view.is-active .collage > *:nth-child(1) { animation-delay: .12s; }
-  .home-view.is-active .collage > *:nth-child(2) { animation-delay: .22s; }
-  .home-view.is-active .collage > *:nth-child(3) { animation-delay: .32s; }
-  .home-view.is-active .collage > *:nth-child(4) { animation-delay: .4s; }
-  .home-view.is-active .collage > *:nth-child(5) { animation-delay: .5s; }
-  @keyframes riseIn {
-    from { opacity: 0; transform: translateY(22px); }
-    to   { opacity: 1; transform: translateY(0); }
+  .home-view.is-active .collage > *:nth-child(1) { animation-delay: .1s; }
+  .home-view.is-active .collage > *:nth-child(2) { animation-delay: .2s; }
+  .home-view.is-active .collage > *:nth-child(3) { animation-delay: .3s; }
+  .home-view.is-active .collage > *:nth-child(4) { animation-delay: .38s; }
+  .home-view.is-active .collage > *:nth-child(5) { animation-delay: .48s; }
+  @keyframes fadeInCollage {
+    from { opacity: 0; }
+    to   { opacity: 1; }
   }
 
   /* 1. 물결 테두리 아이보리 이름 카드 */
@@ -684,7 +691,6 @@
   .details-wrap {
     position: relative;
     width: 98%;
-    transform: rotate(-2deg);
   }
   .details-flowers {
     position: absolute;
@@ -708,11 +714,12 @@
     border: 0;
     background: none;
     cursor: pointer;
+    transform: rotate(-2deg);
     filter: drop-shadow(0 14px 18px rgba(45, 28, 20, .24));
     transition: transform .28s ease, filter .28s ease;
   }
-  .details-card:hover { transform: translateY(-3px); }
-  .details-card:active { transform: translateY(0) scale(.985); }
+  .details-card:hover { transform: rotate(-2deg) translateY(-3px); }
+  .details-card:active { transform: rotate(-2deg) scale(.985); }
   .details-card:focus-visible { outline: 1px dashed rgba(93, 72, 60, .6); outline-offset: 4px; }
   .details-lace { display: block; width: 100%; height: 100%; object-fit: contain; }
   .details-title {
@@ -1585,6 +1592,10 @@
         <span class="cover-fold cover-fold-l" aria-hidden="true"></span>
         <span class="cover-fold cover-fold-r" aria-hidden="true"></span>
         <span class="cover-fold cover-fold-b" aria-hidden="true"></span>
+        <svg class="cover-seams" viewBox="0 0 460 316" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M 0 316 L 230 196 L 460 316" fill="none" stroke="#120A06" stroke-opacity=".55" stroke-width="1.6"/>
+          <path d="M 2 314 L 230 194 L 458 314" fill="none" stroke="#F0DFC8" stroke-opacity=".14" stroke-width=".8"/>
+        </svg>
         <div class="cover-flap" aria-hidden="true">
           <div class="cover-flap-face"></div>
           <div class="cover-flap-back"></div>
