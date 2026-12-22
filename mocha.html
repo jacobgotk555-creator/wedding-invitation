@@ -25,7 +25,7 @@
 <meta name="twitter:image" content="https://jacobgotk555-creator.github.io/wedding-invitation/images/poster-v2.jpg">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='38' cy='58' r='24' fill='none' stroke='%233A2620' stroke-width='6'/%3E%3Ccircle cx='62' cy='58' r='24' fill='none' stroke='%239C8156' stroke-width='6'/%3E%3C/svg%3E">
-<link rel="preload" as="image" href="images/mocha/bg-embossed.jpg">
+<link rel="preload" as="image" href="images/mocha/bg-embossed.jpg?v=2">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -112,7 +112,7 @@
     justify-content: center;
     overflow: hidden;
     background-color: var(--ivory);
-    background-image: url("images/mocha/bg-embossed.jpg");
+    background-image: url("images/mocha/bg-embossed.jpg?v=2");
     background-position: center center;
     background-size: cover;
     background-repeat: no-repeat;
@@ -120,7 +120,7 @@
     transition: opacity .85s ease, transform .95s cubic-bezier(.4, 0, .2, 1);
   }
   @media (max-aspect-ratio: 7 / 8) {
-    .cover-view { background-image: url("images/mocha/bg-embossed-portrait.jpg"); }
+    .cover-view { background-image: url("images/mocha/bg-embossed-portrait.jpg?v=2"); }
   }
   .cover-view::after {
     content: "";
@@ -225,7 +225,7 @@
     inset: 0;
     z-index: 0;
     border-radius: 3px;
-    background: #3A2620 url("images/mocha/linen-mocha.jpg") center / cover no-repeat;
+    background: #3A2620 url("images/mocha/linen-mocha.jpg?v=2") center / cover no-repeat;
     box-shadow:
       0 30px 46px -18px rgba(38, 24, 18, .64),
       0 12px 22px -10px rgba(38, 24, 18, .42),
@@ -284,12 +284,12 @@
   .cover-flap-face {
     background:
       linear-gradient(180deg, rgba(255, 246, 232, .12) 0%, rgba(255, 246, 232, .04) 48%, rgba(14, 8, 4, .28) 100%),
-      url("images/mocha/linen-mocha.jpg") center / cover no-repeat;
+      url("images/mocha/linen-mocha.jpg?v=2") center / cover no-repeat;
     filter: drop-shadow(0 4px 4px rgba(16, 9, 5, .6));
   }
   .cover-flap-back {
     transform: rotateY(180deg);
-    background: #3A2620 url("images/mocha/envelope-liner.jpg") center 42% / cover no-repeat;
+    background: #3A2620 url("images/mocha/envelope-liner.jpg?v=2") center 42% / cover no-repeat;
     filter: drop-shadow(0 3px 4px rgba(22, 12, 8, .4));
   }
   .cover-flap-back::after {
@@ -496,7 +496,7 @@
     position: relative;
     width: 100%;
     aspect-ratio: 400 / 470;
-    background: #ECE6DE url("images/mocha/bg-embossed.jpg") center / cover no-repeat;
+    background: #ECE6DE url("images/mocha/bg-embossed.jpg?v=2") center / cover no-repeat;
     background-blend-mode: soft-light;
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 470' preserveAspectRatio='none'%3E%3Cpath d='M20 36 C62 8 112 6 152 26 C180 40 220 40 248 26 C288 6 338 8 380 36 C394 46 396 64 396 82 L396 388 C396 406 394 424 380 434 C338 462 288 464 248 444 C220 430 180 430 152 444 C112 464 62 462 20 434 C6 424 4 406 4 388 L4 82 C4 64 6 46 20 36 Z'/%3E%3C/svg%3E");
     mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 470' preserveAspectRatio='none'%3E%3Cpath d='M20 36 C62 8 112 6 152 26 C180 40 220 40 248 26 C288 6 338 8 380 36 C394 46 396 64 396 82 L396 388 C396 406 394 424 380 434 C338 462 288 464 248 444 C220 430 180 430 152 444 C112 464 62 462 20 434 C6 424 4 406 4 388 L4 82 C4 64 6 46 20 36 Z'/%3E%3C/svg%3E");
@@ -573,7 +573,7 @@
     margin-top: 12px;
     overflow: hidden;
     border-radius: 2px;
-    background: #34211B url("images/mocha/date-card-emboss.jpg") center / cover no-repeat;
+    background: #34211B url("images/mocha/date-card-emboss.jpg?v=2") center / cover no-repeat;
     box-shadow: 0 18px 28px rgba(42, 26, 18, .4), 0 4px 8px rgba(42, 26, 18, .25);
     transform: rotate(1.1deg);
     color: #EFE6DA;
@@ -722,7 +722,7 @@
   .details-card:hover { transform: rotate(-2deg) translateY(-3px); }
   .details-card:active { transform: rotate(-2deg) scale(.985); }
   .details-card:focus-visible { outline: 1px dashed rgba(93, 72, 60, .6); outline-offset: 4px; }
-  .details-lace { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .details-lace { display: block; width: 100%; height: 100%; object-fit: contain; filter: sepia(.12) saturate(.9) brightness(1.01); }
   .details-title {
     position: absolute;
     top: 32%;
@@ -1550,6 +1550,10 @@
   @media (max-width: 480px) {
     .home-inner { padding: 58px 12px 0; }
     .open-env-wrap { width: min(81vw, 390px); }
+    .cover-florals-left { left: -18%; top: 44%; width: 48%; }
+    .cover-florals-right { right: -10%; top: 46%; width: 22%; }
+    .open-floral-left { left: -18%; top: 41%; width: 48%; }
+    .open-floral-right { right: -10%; top: 44%; width: 22%; }
     .collage { column-gap: 8px; row-gap: 26px; }
     .wave-card-shadow { width: 100%; }
     .date-card { width: 94%; margin-top: 10px; }
@@ -1586,8 +1590,8 @@
     </div>
 
     <div class="cover-stage">
-      <img class="cover-florals-left" src="images/mocha/florals-accent.jpg" alt="" aria-hidden="true" draggable="false">
-      <img class="cover-florals-right" src="images/mocha/florals-sprig.jpg" alt="" aria-hidden="true" draggable="false">
+      <img class="cover-florals-left" src="images/mocha/florals-accent.jpg?v=2" alt="" aria-hidden="true" draggable="false">
+      <img class="cover-florals-right" src="images/mocha/florals-sprig.jpg?v=2" alt="" aria-hidden="true" draggable="false">
       <div class="cover-env">
         <div class="cover-env-base" aria-hidden="true"></div>
         <span class="cover-fold cover-fold-l" aria-hidden="true"></span>
@@ -1602,7 +1606,7 @@
           <div class="cover-flap-back"></div>
         </div>
         <div class="cover-seal" aria-hidden="true">
-          <img class="cover-seal-wax" src="images/mocha/wax-seal-gold.png" alt="" draggable="false">
+          <img class="cover-seal-wax" src="images/mocha/wax-seal-gold.png?v=2" alt="" draggable="false">
           <img class="cover-seal-mono" src="images/monogram.png" alt="" draggable="false">
         </div>
         <span class="media-shield" aria-hidden="true"></span>
@@ -1622,8 +1626,8 @@
 
     <!-- 열린 모카 린넨 봉투 + 빈티지 정원 분수 에칭 -->
     <section class="open-env-wrap" aria-label="열린 모카 린넨 봉투">
-      <img class="open-floral-left" src="images/mocha/florals-accent.jpg" alt="" aria-hidden="true" draggable="false">
-      <img class="open-floral-right" src="images/mocha/florals-sprig.jpg" alt="" aria-hidden="true" draggable="false">
+      <img class="open-floral-left" src="images/mocha/florals-accent.jpg?v=2" alt="" aria-hidden="true" draggable="false">
+      <img class="open-floral-right" src="images/mocha/florals-sprig.jpg?v=2" alt="" aria-hidden="true" draggable="false">
 
       <div class="open-env">
         <svg class="open-env-svg" viewBox="0 0 500 560" role="img" aria-label="빈티지 정원 에칭 속지가 들어 있는 열린 모카 린넨 봉투와 앤틱 골드 왁스 실링">
@@ -1662,14 +1666,14 @@
 
           <!-- 빈티지 정원 분수 에칭 속지 -->
           <g clip-path="url(#flapLinerClip)">
-            <image class="liner-img" href="images/mocha/envelope-liner.jpg" x="0" y="0" width="500" height="360" preserveAspectRatio="xMidYMid slice"/>
+            <image class="liner-img" href="images/mocha/envelope-liner.jpg?v=2" x="0" y="0" width="500" height="360" preserveAspectRatio="xMidYMid slice"/>
             <ellipse cx="250" cy="196" rx="128" ry="64" fill="url(#textScrim)"/>
             <rect x="0" y="0" width="500" height="360" fill="url(#linerShade)"/>
           </g>
 
           <!-- 봉투 앞주머니 -->
           <g clip-path="url(#pocketClip)">
-            <image href="images/mocha/linen-mocha.jpg" x="0" y="0" width="500" height="560" preserveAspectRatio="xMidYMid slice" style="filter: brightness(.94)"/>
+            <image href="images/mocha/linen-mocha.jpg?v=2" x="0" y="0" width="500" height="560" preserveAspectRatio="xMidYMid slice" style="filter: brightness(.94)"/>
             <rect x="0" y="0" width="500" height="560" fill="url(#pocketShade)"/>
           </g>
 
@@ -1684,14 +1688,14 @@
 
           <!-- 앤틱 골드 왁스 실링 + 모노그램 -->
           <g filter="url(#sealDrop)">
-            <image href="images/mocha/wax-seal-gold.png" x="196" y="288" width="108" height="108"/>
+            <image href="images/mocha/wax-seal-gold.png?v=2" x="196" y="288" width="108" height="108"/>
           </g>
           <image class="seal-mono" href="images/monogram.png" x="224" y="315" width="52" height="52" opacity=".9"/>
         </svg>
         <p class="open-env-title"><span>We</span><span>Said Yes</span></p>
       </div>
 
-      <img class="open-euc-small" src="images/mocha/florals-sprig.jpg" alt="" aria-hidden="true" draggable="false">
+      <img class="open-euc-small" src="images/mocha/florals-sprig.jpg?v=2" alt="" aria-hidden="true" draggable="false">
     </section>
 
     <!-- 스테이셔너리 콜라주 -->
@@ -1743,13 +1747,13 @@
       <!-- 3. 레이스 카드 + 브라운 새틴 리본 보우 (Details) -->
       <div class="collage-col collage-left collage-row2">
         <div class="details-wrap">
-          <img class="details-flowers" src="images/mocha/florals-accent.jpg" alt="" aria-hidden="true" draggable="false">
+          <img class="details-flowers" src="images/mocha/florals-accent.jpg?v=2" alt="" aria-hidden="true" draggable="false">
           <button class="details-card" id="openDetailsBtn" type="button" aria-label="The Details 보기">
-            <img class="details-lace" src="images/mocha/lace-card.png" alt="" draggable="false">
+            <img class="details-lace" src="images/mocha/lace-card.png?v=2" alt="" draggable="false">
             <span class="details-title">Details</span>
             <span class="details-sub">CLICK HERE</span>
             <span class="details-band" aria-hidden="true"></span>
-            <img class="details-bow" src="images/mocha/bow-satin.png" alt="" aria-hidden="true" draggable="false">
+            <img class="details-bow" src="images/mocha/bow-satin.png?v=2" alt="" aria-hidden="true" draggable="false">
           </button>
         </div>
       </div>
@@ -1757,7 +1761,7 @@
       <!-- 4. 앤틱 브론즈 엠보싱 메달리온 (Kindly / Wishes / here) -->
       <div class="collage-col collage-right collage-row2">
         <button class="medallion-btn" id="openAccountBtn" type="button" aria-label="마음 전하실 곳 보기">
-          <img class="medallion-img" src="images/mocha/medallion-bronze.png" alt="" draggable="false">
+          <img class="medallion-img" src="images/mocha/medallion-bronze.png?v=2" alt="" draggable="false">
           <span class="medallion-text">
             <span class="med-kindly">Kindly</span>
             <span class="med-main">Wishes</span>
@@ -1768,8 +1772,8 @@
 
       <!-- 5. 기울어진 폴라로이드 2장 (Our Story) -->
       <div class="collage-polaroids">
-        <img class="pol-sprig" src="images/mocha/florals-sprig.jpg" alt="" aria-hidden="true" draggable="false">
-        <img class="pol-bouquet" src="images/mocha/florals-accent.jpg" alt="" aria-hidden="true" draggable="false">
+        <img class="pol-sprig" src="images/mocha/florals-sprig.jpg?v=2" alt="" aria-hidden="true" draggable="false">
+        <img class="pol-bouquet" src="images/mocha/florals-accent.jpg?v=2" alt="" aria-hidden="true" draggable="false">
         <button class="polaroid-pair" id="openGalleryBtn" type="button" aria-label="Our Story 사진 보기">
           <span class="polaroid pol-left">
             <span class="polaroid-photo"><img src="images/01.jpg" alt="웨딩 사진 1" draggable="false"></span>
@@ -1786,7 +1790,7 @@
 
     <!-- 푸터: 샴페인 타워 + WITH LOVE + 공유 -->
     <footer class="home-footer">
-      <img class="champagne" src="images/mocha/champagne-tower.png" alt="" aria-hidden="true" draggable="false">
+      <img class="champagne" src="images/mocha/champagne-tower.png?v=2" alt="" aria-hidden="true" draggable="false">
       <p class="footer-kicker">WITH LOVE</p>
       <p class="footer-names">Jisu <span class="amp">&amp;</span> Youjin</p>
       <div class="share-actions">
