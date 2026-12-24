@@ -1,0 +1,2712 @@
+<!DOCTYPE html>
+<html lang="en" data-wide>
+<head>
+<meta charset="UTF-8"><style data-font-shelf>@font-face{font-family:"Pretendard";src:url("images/std-wife/fonts/Pretendard-Regular.subset.1b6eb6ba.woff") format("woff");font-weight:400;font-style:normal;font-display:swap}@font-face{font-family:"Pretendard";src:url("images/std-wife/fonts/Pretendard-Bold.subset.23015e23.woff") format("woff");font-weight:700;font-style:normal;font-display:swap}</style><style data-line-icons>
+/*
+ISC License
+
+Copyright (c) for portions of Lucide are held by Cole Bemis 2013-2023 as part of Feather (MIT). All other copyright (c) for Lucide are held by Lucide Contributors 2025.
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The MIT License (MIT) (for portions derived from Feather)
+
+Copyright (c) 2013-2023 Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+*/
+:where(svg.glyph,svg:has(>use[href^="#glyph-"])){flex:none;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+:where(svg.glyph:not([width]),svg:not([width]):has(>use[href^="#glyph-"])){width:20px}
+:where(svg.glyph:not([height]),svg:not([height]):has(>use[href^="#glyph-"])){height:20px}
+</style><script data-line-icons>(function (shapes) {
+var root = document.documentElement;
+var sheet = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+sheet.setAttribute("data-line-icons", "");
+sheet.setAttribute("aria-hidden", "true");
+sheet.style.display = "none";
+sheet.innerHTML = Object.keys(shapes).map(function (name) {
+return "\u003csymbol id='glyph-" + name + "' viewBox='0 0 24 24' fill='none'>" +
+shapes[name] + "\u003c/symbol>";
+}).join("");
+var watch = new MutationObserver(place);
+function place() {
+if (!document.body) return;
+watch.disconnect();
+root.appendChild(sheet);
+}
+watch.observe(root, { childList: true });
+place();
+document.currentScript.remove();
+})({"alert-circle":"\u003ccircle cx='12' cy='12' r='10'/>\u003cline x1='12' x2='12' y1='8' y2='12'/>\u003cline x1='12' x2='12.01' y1='16' y2='16'/>","arrow-left":"\u003cpath d='m12 19-7-7 7-7'/>\u003cpath d='M19 12H5'/>","arrow-right":"\u003cpath d='M5 12h14'/>\u003cpath d='m12 5 7 7-7 7'/>","bed":"\u003cpath d='M2 4v16'/>\u003cpath d='M2 8h18a2 2 0 0 1 2 2v10'/>\u003cpath d='M2 17h20'/>\u003cpath d='M6 8v9'/>","bell":"\u003cpath d='M10.268 21a2 2 0 0 0 3.464 0'/>\u003cpath d='M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326'/>","book":"\u003cpath d='M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20'/>","bookmark":"\u003cpath d='m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z'/>","briefcase":"\u003cpath d='M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16'/>\u003crect width='20' height='14' x='2' y='6' rx='2'/>","calendar":"\u003cpath d='M8 2v4'/>\u003cpath d='M16 2v4'/>\u003crect width='18' height='18' x='3' y='4' rx='2'/>\u003cpath d='M3 10h18'/>","camera":"\u003cpath d='M13.997 4a2 2 0 0 1 1.76 1.05l.486.9A2 2 0 0 0 18.003 7H20a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h1.997a2 2 0 0 0 1.759-1.048l.489-.904A2 2 0 0 1 10.004 4z'/>\u003ccircle cx='12' cy='13' r='3'/>","car":"\u003cpath d='M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2'/>\u003ccircle cx='7' cy='17' r='2'/>\u003cpath d='M9 17h6'/>\u003ccircle cx='17' cy='17' r='2'/>","chart-bar":"\u003cpath d='M5 21v-6'/>\u003cpath d='M12 21V3'/>\u003cpath d='M19 21V9'/>","check-circle":"\u003ccircle cx='12' cy='12' r='10'/>\u003cpath d='m9 12 2 2 4-4'/>","check":"\u003cpath d='M20 6 9 17l-5-5'/>","chevron-down":"\u003cpath d='m6 9 6 6 6-6'/>","chevron-left":"\u003cpath d='m15 18-6-6 6-6'/>","chevron-right":"\u003cpath d='m9 18 6-6-6-6'/>","chevron-up":"\u003cpath d='m18 15-6-6-6 6'/>","circle":"\u003ccircle cx='12' cy='12' r='10'/>","clock":"\u003cpath d='M12 6v6l4 2'/>\u003ccircle cx='12' cy='12' r='10'/>","cloud":"\u003cpath d='M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z'/>","coffee":"\u003cpath d='M10 2v2'/>\u003cpath d='M14 2v2'/>\u003cpath d='M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1'/>\u003cpath d='M6 2v2'/>","download":"\u003cpath d='M12 15V3'/>\u003cpath d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/>\u003cpath d='m7 10 5 5 5-5'/>","droplet":"\u003cpath d='M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z'/>","dumbbell":"\u003cpath d='M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z'/>\u003cpath d='m2.5 21.5 1.4-1.4'/>\u003cpath d='m20.1 3.9 1.4-1.4'/>\u003cpath d='M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z'/>\u003cpath d='m9.6 14.4 4.8-4.8'/>","ellipsis":"\u003ccircle cx='12' cy='12' r='1'/>\u003ccircle cx='19' cy='12' r='1'/>\u003ccircle cx='5' cy='12' r='1'/>","eye":"\u003cpath d='M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0'/>\u003ccircle cx='12' cy='12' r='3'/>","filter":"\u003cpath d='M2 5h20'/>\u003cpath d='M6 12h12'/>\u003cpath d='M9 19h6'/>","flag":"\u003cpath d='M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.333 2q2 0 3.067-.8A1 1 0 0 1 20 4v10a1 1 0 0 1-.4.8A6 6 0 0 1 16 16c-3 0-5-2-8-2a6 6 0 0 0-4 1.528'/>","flame":"\u003cpath d='M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4'/>","gift":"\u003crect x='3' y='8' width='18' height='4' rx='1'/>\u003cpath d='M12 8v13'/>\u003cpath d='M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7'/>\u003cpath d='M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5'/>","glass":"\u003cpath d='M5.116 4.104A1 1 0 0 1 6.11 3h11.78a1 1 0 0 1 .994 1.105L17.19 20.21A2 2 0 0 1 15.2 22H8.8a2 2 0 0 1-2-1.79z'/>\u003cpath d='M6 12a5 5 0 0 1 6 0 5 5 0 0 0 6 0'/>","grid":"\u003crect width='7' height='7' x='3' y='3' rx='1'/>\u003crect width='7' height='7' x='14' y='3' rx='1'/>\u003crect width='7' height='7' x='14' y='14' rx='1'/>\u003crect width='7' height='7' x='3' y='14' rx='1'/>","heart":"\u003cpath d='M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5'/>","home":"\u003cpath d='M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8'/>\u003cpath d='M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z'/>","image":"\u003crect width='18' height='18' x='3' y='3' rx='2' ry='2'/>\u003ccircle cx='9' cy='9' r='2'/>\u003cpath d='m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21'/>","info":"\u003ccircle cx='12' cy='12' r='10'/>\u003cpath d='M12 16v-4'/>\u003cpath d='M12 8h.01'/>","leaf":"\u003cpath d='M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z'/>\u003cpath d='M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12'/>","link":"\u003cpath d='M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71'/>\u003cpath d='M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71'/>","list":"\u003cpath d='M3 5h.01'/>\u003cpath d='M3 12h.01'/>\u003cpath d='M3 19h.01'/>\u003cpath d='M8 5h13'/>\u003cpath d='M8 12h13'/>\u003cpath d='M8 19h13'/>","lock":"\u003crect width='18' height='11' x='3' y='11' rx='2' ry='2'/>\u003cpath d='M7 11V7a5 5 0 0 1 10 0v4'/>","mail":"\u003cpath d='m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7'/>\u003crect x='2' y='4' width='20' height='16' rx='2'/>","map-pin":"\u003cpath d='M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0'/>\u003ccircle cx='12' cy='10' r='3'/>","megaphone":"\u003cpath d='M11 6a13 13 0 0 0 8.4-2.8A1 1 0 0 1 21 4v12a1 1 0 0 1-1.6.8A13 13 0 0 0 11 14H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z'/>\u003cpath d='M6 14a12 12 0 0 0 2.4 7.2 2 2 0 0 0 3.2-2.4A8 8 0 0 1 10 14'/>\u003cpath d='M8 6v8'/>","minus":"\u003cpath d='M5 12h14'/>","moon":"\u003cpath d='M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401'/>","music":"\u003cpath d='M9 18V5l12-2v13'/>\u003ccircle cx='6' cy='18' r='3'/>\u003ccircle cx='18' cy='16' r='3'/>","pause":"\u003crect x='14' y='3' width='5' height='18' rx='1'/>\u003crect x='5' y='3' width='5' height='18' rx='1'/>","pencil":"\u003cpath d='M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z'/>\u003cpath d='m15 5 4 4'/>","phone":"\u003cpath d='M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384'/>","plane":"\u003cpath d='M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z'/>","play":"\u003cpath d='M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z'/>","plus":"\u003cpath d='M5 12h14'/>\u003cpath d='M12 5v14'/>","receipt":"\u003cpath d='M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z'/>\u003cpath d='M14 8H8'/>\u003cpath d='M16 12H8'/>\u003cpath d='M13 16H8'/>","repeat":"\u003cpath d='m17 2 4 4-4 4'/>\u003cpath d='M3 11v-1a4 4 0 0 1 4-4h14'/>\u003cpath d='m7 22-4-4 4-4'/>\u003cpath d='M21 13v1a4 4 0 0 1-4 4H3'/>","rotate-ccw":"\u003cpath d='M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8'/>\u003cpath d='M3 3v5h5'/>","search":"\u003cpath d='m21 21-4.34-4.34'/>\u003ccircle cx='11' cy='11' r='8'/>","settings":"\u003cpath d='M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915'/>\u003ccircle cx='12' cy='12' r='3'/>","share":"\u003cpath d='M12 2v13'/>\u003cpath d='m16 6-4-4-4 4'/>\u003cpath d='M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8'/>","shopping-bag":"\u003cpath d='M16 10a4 4 0 0 1-8 0'/>\u003cpath d='M3.103 6.034h17.794'/>\u003cpath d='M3.4 5.467a2 2 0 0 0-.4 1.2V20a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6.667a2 2 0 0 0-.4-1.2l-2-2.667A2 2 0 0 0 17 2H7a2 2 0 0 0-1.6.8z'/>","star":"\u003cpath d='M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z'/>","sun":"\u003ccircle cx='12' cy='12' r='4'/>\u003cpath d='M12 2v2'/>\u003cpath d='M12 20v2'/>\u003cpath d='m4.93 4.93 1.41 1.41'/>\u003cpath d='m17.66 17.66 1.41 1.41'/>\u003cpath d='M2 12h2'/>\u003cpath d='M20 12h2'/>\u003cpath d='m6.34 17.66-1.41 1.41'/>\u003cpath d='m19.07 4.93-1.41 1.41'/>","tag":"\u003cpath d='M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z'/>\u003ccircle cx='7.5' cy='7.5' r='.5' fill='currentColor'/>","target":"\u003ccircle cx='12' cy='12' r='10'/>\u003ccircle cx='12' cy='12' r='6'/>\u003ccircle cx='12' cy='12' r='2'/>","timer":"\u003cline x1='10' x2='14' y1='2' y2='2'/>\u003cline x1='12' x2='15' y1='14' y2='11'/>\u003ccircle cx='12' cy='14' r='8'/>","trash":"\u003cpath d='M10 11v6'/>\u003cpath d='M14 11v6'/>\u003cpath d='M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6'/>\u003cpath d='M3 6h18'/>\u003cpath d='M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2'/>","trending-down":"\u003cpath d='M16 17h6v-6'/>\u003cpath d='m22 17-8.5-8.5-5 5L2 7'/>","trending-up":"\u003cpath d='M16 7h6v6'/>\u003cpath d='m22 7-8.5 8.5-5-5L2 17'/>","upload":"\u003cpath d='M12 3v12'/>\u003cpath d='m17 8-5-5-5 5'/>\u003cpath d='M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4'/>","user":"\u003cpath d='M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2'/>\u003ccircle cx='12' cy='7' r='4'/>","utensils":"\u003cpath d='M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2'/>\u003cpath d='M7 2v20'/>\u003cpath d='M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7'/>","wallet":"\u003cpath d='M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1'/>\u003cpath d='M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4'/>","x":"\u003cpath d='M18 6 6 18'/>\u003cpath d='m6 6 12 12'/>"});</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Jisu &amp; Youjin — Just Married</title>
+<meta name="description" content="결혼합니다.">
+<meta name="theme-color" content="#eeece7">
+
+<!-- ▼ Open Graph: 카카오톡 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="박지수♥이유진">
+<meta property="og:title" content="박지수♥이유진">
+<meta property="og:description" content="결혼합니다.">
+<meta property="og:url" content="https://jacobgotk555-creator.github.io/wedding-invitation/save-the-date.html">
+<link rel="canonical" href="https://jacobgotk555-creator.github.io/wedding-invitation/save-the-date.html">
+<meta property="og:image" content="https://jacobgotk555-creator.github.io/wedding-invitation/images/poster-v2.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="박지수와 이유진">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="박지수♥이유진">
+<meta name="twitter:description" content="결혼합니다.">
+<meta name="twitter:image" content="https://jacobgotk555-creator.github.io/wedding-invitation/images/poster-v2.jpg">
+
+<!-- Kakao JS SDK v2 (카카오톡 공유) -->
+<script src="https://t1.kakaocdn.net/kakao_js_sdk/2.7.4/kakao.min.js" crossorigin="anonymous"></script>
+
+<style>
+  /* EXACT font verified live on demo.laceandfound.com (document.fonts -> "Canva Sans"):
+     canva_sans.woff     = Canva Sans (Latin) — used on ALL headings, body, Save the Date, R/C, Love Story, Details, Kindly Rsvp
+     canva_sans_ext.woff = Canva Sans (Latin Extended)
+     display.ttf         = New Icon Script — used ONLY for "Future Mr & Mrs" on the 4-cut strips
+     serif.woff          = Classic serif — used ONLY for countdown timer digits
+  */
+  @font-face {
+    font-family: "LFMain";
+    src: url("images/std-wife/fonts/canva_sans.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "LFPinyon";
+    src: url("images/std-wife/fonts/pinyon.ttf") format("truetype"), url("images/std-wife/fonts/pinyon.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  @font-face {
+    font-family: "LFScript";
+    src: url("images/std-wife/fonts/display.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "LFSerif";
+    src: url("images/std-wife/fonts/serif.woff") format("woff");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+  }
+
+  :root {
+    --bg: #eeece7;
+    --ink: #5b5232;
+    --ink-brown: #664a38;
+    --ink-gold: #7e7556;
+    --font-ko: "Apple SD Gothic Neo", -apple-system, BlinkMacSystemFont, "Pretendard", sans-serif;
+    --burgundy: #4a151b;
+    --card-bg: #f6f4ef;
+    --border-soft: rgba(91, 82, 50, 0.22);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    width: 100%;
+    min-height: 100%;
+    background: var(--bg);
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    color: var(--ink);
+    font-family: "LFMain", -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+  }
+
+  body {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .page {
+    display: none;
+    width: 100%;
+    min-height: 100vh;
+    background: var(--bg);
+  }
+  .page.active {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* =========================
+     PAGE 1: PHOTOBOOTH
+     Exact slot coordinates measured from p1_frame.png (433x800):
+       slot dark opening: left=33.72%, width=30.48% (center=49.0%), top=19.75%, bot=20.88%
+     ========================= */
+  #page-1 {
+    justify-content: center;
+    padding: max(20px, env(safe-area-inset-top)) 16px max(24px, env(safe-area-inset-bottom));
+    height: 100dvh;
+    min-height: 100dvh;
+    overflow: hidden;
+  }
+
+  .p1-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0;
+    width: 100%;
+    height: 100%;
+    max-width: 440px;
+    margin: 0 auto;
+  }
+
+  /* Exact live DOM from ivory-photobooth-save-the-date/photobooth */
+  .p1-eyebrow {
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 0.8px;
+    padding-left: 0.8px;
+    word-spacing: 0px;
+    line-height: 19px;
+    text-transform: uppercase;
+    color: #5b5232;
+    text-align: center;
+    margin-bottom: 14px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Exact live DOM: New Icon Script 48px, letter-spacing normal, line-height 51px */
+  .p1-title {
+    font-family: "LFScript", Georgia, serif;
+    font-size: min(48px, 12.2vw);
+    font-weight: 400;
+    letter-spacing: normal;
+    word-spacing: 0px;
+    color: #5b5232;
+    text-align: center;
+    line-height: 51px;
+    white-space: nowrap;
+    margin-top: 0;
+    margin-bottom: 24px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .p1-stage {
+    position: relative;
+    width: min(92vw, calc((100dvh - 230px) * 433 / 655), 420px);
+    aspect-ratio: 433 / 655;
+    margin: 0 auto;
+    flex-shrink: 1;
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .p1-bow { display: none; }
+
+  .p1-frame-wrap {
+    position: absolute;
+    top: -9.5%;
+    left: 50%;
+    width: 100%;
+    transform: translateX(-50%);
+    z-index: 2;
+    container-type: inline-size;
+  }
+
+  .p1-frame-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    position: relative;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .p1-slot-mask {
+    position: absolute;
+    top: 20.85%;
+    left: 49.08%;
+    width: 29.6%;
+    height: 62%;
+    transform: translateX(-50%);
+    overflow: hidden;
+    z-index: 3;
+    pointer-events: none;
+  }
+
+  .p1-strip {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #ffffff;
+    padding: 6% 6% 6% 6%;
+    box-shadow: 0 4px 14px rgba(40, 32, 20, 0.24);
+    display: flex;
+    flex-direction: column;
+    gap: 4%;
+    transform: translateY(-102%) rotate(0deg);
+  }
+
+  .p1-slot-mask::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 10px;
+    background: linear-gradient(to bottom, rgba(38, 28, 14, 0.34), rgba(38, 28, 14, 0));
+    z-index: 5;
+    pointer-events: none;
+  }
+
+  .p1-strip.drop {
+    animation: photoBoothPrint 2.65s linear forwards;
+  }
+
+  @keyframes photoBoothPrint {
+    0%   { transform: translateY(-102%) rotate(0deg); }
+    15%  { transform: translateY(-76%) rotate(-0.35deg); }
+    22%  { transform: translateY(-76%) rotate(0deg); }
+    37%  { transform: translateY(-52%) rotate(0.3deg); }
+    44%  { transform: translateY(-52%) rotate(0deg); }
+    59%  { transform: translateY(-28%) rotate(-0.25deg); }
+    66%  { transform: translateY(-28%) rotate(0deg); }
+    78%  { transform: translateY(-4%) rotate(0.2deg); }
+    84%  { transform: translateY(-4%) rotate(0deg); }
+    92%  { transform: translateY(14%) rotate(-1.0deg); }
+    96%  { transform: translateY(10.5%) rotate(0.5deg); }
+    100% { transform: translateY(12.5%) rotate(0deg); }
+  }
+
+  .p1-cut {
+    width: 100%;
+    aspect-ratio: 1 / 0.80;
+    overflow: hidden;
+    background: #141414;
+  }
+
+  .p1-cut img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+    display: block;
+  }
+
+  .p1-strip-caption {
+    font-family: "LFScript", Georgia, serif;
+    font-size: clamp(7px, 2.05vw, 9.5px);
+    color: #827b6c;
+    text-align: center;
+    padding-top: 2px;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  /* Exact live DOM: LFSerif 16px, letter-spacing 2.4px, line-height 19px, #5b5232 */
+  @keyframes gentleBlink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.32; }
+  }
+  .p1-tap-label {
+    position: absolute;
+    left: 49.42%;
+    top: 46.25%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    font-family: "LFSerif", Georgia, serif;
+    font-size: clamp(11px, 5.2cqi, 18px);
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    padding-left: 0.06em;
+    white-space: nowrap;
+    text-transform: uppercase;
+    color: #8c7d5e;
+    text-shadow: 0 1px 0 rgba(255, 252, 244, 0.58);
+    z-index: 4;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+    animation: gentleBlink 1.8s ease-in-out infinite;
+  }
+  .p1-tap-label.hidden {
+    opacity: 0;
+    animation: none;
+  }
+  .p1-open-btn {
+    margin-top: -8px;
+    padding: 0 24px;
+    padding-left: calc(24px + 2.4px);
+    min-height: 36px;
+    flex-shrink: 0;
+    background: transparent;
+    border: none;
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2.4px;
+    line-height: 19px;
+    text-transform: uppercase;
+    color: #5b5232;
+    cursor: pointer;
+    -webkit-font-smoothing: antialiased;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.45s ease;
+  }
+  .p1-open-btn.show {
+    opacity: 1;
+    pointer-events: auto;
+    animation: gentleBlink 1.8s ease-in-out infinite;
+  }
+
+  /* =========================
+     PAGE 2: SAVE THE DATE
+     Canvas: 900 x 2760px
+     ========================= */
+  #page-2 {
+    align-items: center;
+    padding-top: max(31px, env(safe-area-inset-top));
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .p2-shell {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  .p2-canvas-outer {
+    position: relative;
+    margin: 0 auto;
+  }
+
+  .p2-canvas {
+    position: relative;
+    width: 900px;
+    height: 4128.8px;
+    transform-origin: top left;
+    background: var(--bg);
+  }
+
+  .p2-lower-shift {
+    position: relative;
+    top: 390px;
+    width: 900px;
+    height: 3739px;
+  }
+
+  /* Open ivory envelope + tilted photo card ('Just / Married') + scalloped tassel tag ('Jisu / & / Youjin') */
+  .p2-envelope-wrap {
+    left: 142px;
+    top: 18px;
+    width: 616px;
+    height: 616px;
+    transform: scale(1.12);
+    transform-origin: 50% 0%;
+    z-index: 3;
+    pointer-events: none;
+  }
+  .p2-env-back {
+    position: absolute;
+    left: 0; top: 0;
+    width: 616px; height: 616px;
+    z-index: 1;
+  }
+  .p2-env-card {
+    position: absolute;
+    left: 96px; top: 96px;
+    width: 418px; height: 354px;
+    transform: rotate(-6deg);
+    transform-origin: 50% 50%;
+    z-index: 2;
+  }
+  .p2-env-card-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%; height: 100%;
+    object-fit: fill;
+    display: none;
+  }
+  .p2-env-photo-box {
+    position: absolute;
+    left: 0; top: 12px;
+    width: 418px; height: 286px;
+    border: 14px solid #f2eee6;
+    border-bottom: 0;
+    padding: 0;
+    background: #f2eee6;
+    box-sizing: border-box;
+    box-shadow: 0 4px 12px rgba(55, 42, 24, 0.12);
+    overflow: hidden;
+    pointer-events: auto;
+    cursor: pointer;
+  }
+  .p2-env-photo {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .p2-env-scrim {
+    position: absolute;
+    inset: 0;
+    background: rgba(52, 42, 30, 0.10);
+  }
+  .p2-env-title {
+    position: absolute;
+    left: 50%;
+    top: 40%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #f7f1e1;
+    pointer-events: none;
+    white-space: nowrap;
+  }
+  .p2-env-title .t-just {
+    display: block;
+    font-family: "LFScript", Georgia, serif;
+    font-size: 44px;
+    font-weight: 400;
+    letter-spacing: 0;
+    padding-left: 0;
+    text-transform: none;
+    line-height: 1.08;
+    margin-bottom: 0;
+  }
+  .p2-env-title .t-married {
+    display: block;
+    font-family: "LFScript", Georgia, serif;
+    font-size: 58px;
+    font-weight: 400;
+    line-height: 1.08;
+  }
+  .p2-env-front {
+    position: absolute;
+    left: 20px; top: 4px;
+    width: 575px; height: 575px;
+    z-index: 3;
+  }
+  .p2-env-mono {
+    position: absolute;
+    left: 304px; top: 422px;
+    width: 54px; height: auto;
+    z-index: 4;
+    transform: translate(-50%, -50%);
+  }
+  .p2-env-tag-wrap {
+    position: absolute;
+    left: 410px; top: 126px;
+    width: 218px; height: 291px;
+    z-index: 5;
+  }
+  .p2-env-tag-img {
+    width: 100%; height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .p2-env-tag-text {
+    position: absolute;
+    left: 48.58%;
+    top: 33.88%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #664a38;
+    font-family: "LFScript", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.08;
+    white-space: nowrap;
+  }
+  .p2-env-tag-text span { display: block; font-size: 34px; }
+  .p2-env-tag-text .amp { font-size: 27px; margin: 0; }
+
+  .p2-canvas img {
+    display: block;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+
+  .abs { position: absolute; }
+
+  .p2-bow {
+    left: 245px;
+    top: 8px;
+    width: 575px;
+    height: auto;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  .p2-oval-wrap {
+    left: 92px;
+    top: 158px;
+    width: 636px;
+    height: 848px;
+    z-index: 2;
+  }
+  .p2-oval-frame {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    pointer-events: none;
+  }
+  /* Dead-center inside cream ruffled oval (original state restored) */
+  .p2-save-text {
+    position: absolute;
+    left: 303px;
+    top: 416px;
+    width: 390px;
+    text-align: center;
+    color: var(--ink);
+    font-family: "LFScript", Georgia, serif;
+    font-weight: 400;
+    line-height: 1.0;
+    transform: translate(-50%, -50%) rotate(-9.5deg);
+    pointer-events: none;
+  }
+  .p2-save-text .t-day {
+    display: block;
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 0.15em;
+    padding-left: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 20px;
+  }
+  .p2-save-text .t-month {
+    display: block;
+    font-family: "LFScript", Georgia, serif;
+    font-size: 70px;
+    letter-spacing: 0;
+    line-height: 1.08;
+  }
+  .p2-save-text .t-daynum {
+    display: block;
+    font-family: "LFScript", Georgia, serif;
+    font-size: 86px;
+    letter-spacing: 0;
+    line-height: 1.08;
+    margin-top: 0;
+  }
+  .p2-save-text .t-year {
+    display: block;
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 20px;
+    letter-spacing: 0.15em;
+    padding-left: 0.15em;
+    color: var(--ink);
+    margin-top: 20px;
+  }
+
+  /* 4-cut strip matching Page 1 (raised cleanly so ribbon & caption sit harmoniously!) */
+  .p2-strip-card {
+    left: 548px;
+    top: 202px;
+    width: 228px;
+    background: #ffffff;
+    padding: 14px 14px 14px 14px;
+    box-shadow: 0 12px 28px rgba(45, 36, 22, 0.22);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    z-index: 3;
+    transform: rotate(10.5deg);
+    transform-origin: center center;
+    pointer-events: auto;
+    cursor: pointer;
+  }
+  .p2-strip-cut {
+    width: 100%;
+    aspect-ratio: 1 / 0.80;
+    overflow: hidden;
+    background: #141414;
+  }
+  .p2-strip-cut img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 22%;
+    display: block;
+  }
+  .p2-strip-caption {
+    font-family: "LFScript", Georgia, serif;
+    font-size: 18px;
+    color: #827b6c;
+    text-align: center;
+    line-height: 1.1;
+    padding-top: 3px;
+    white-space: nowrap;
+  }
+
+  /* Pure original gold vinyl disc (cropped to exact 753x753 square around spindle!) — ZERO artificial haze or filter */
+  .p2-record-wrap {
+    left: 144px;
+    top: 472px;
+    width: 240px;
+    height: 240px;
+    aspect-ratio: 1 / 1;
+    z-index: 8;
+    cursor: pointer;
+  }
+  .p2-record-arc {
+    position: absolute;
+    left: -36px;
+    top: -36px;
+    width: 312px;
+    height: 312px;
+    pointer-events: none;
+    z-index: 2;
+  }
+  .p2-record-arc text {
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 22px;
+    letter-spacing: 0.08em;
+    fill: var(--ink-brown);
+    font-weight: 400;
+  }
+  .p2-record-disc {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 1 / 1;
+    display: block;
+    object-fit: contain;
+    transform-origin: 50% 50%;
+    animation: spinRecord 9s linear infinite;
+    animation-play-state: running;
+  }
+  .p2-record-wrap.paused .p2-record-disc {
+    animation-play-state: paused;
+  }
+  @keyframes spinRecord {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+  /* Exact live Canva play button: 48px translucent dark circle centered at true (50%, 50%) */
+  .p2-record-btn {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 48px;
+    height: 48px;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: none;
+    background: rgba(19, 22, 32, 0.60);
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 4;
+  }
+  .p2-record-btn svg {
+    width: 22px;
+    height: 22px;
+    fill: #ffffff;
+    display: block;
+    margin-left: 2px;
+  }
+
+  /* 100% EXACT live Canva source DOM coordinates scaled from oval (683.75px -> 636px, S=0.93016) */
+  /* Original DOM z-order: ribbon (idx 6) -> calla lily (idx 7) -> heart locket (idx 10) */
+  /* 100.000% LITERAL live Canva inner crop box (Izwocg -36.6, -7.5 inside 407.9x389.9) */
+  .p2-ribbon {
+    left: 239px;
+    top: 606px;
+    width: 499px;
+    height: auto;
+    z-index: 6;
+    transform: rotate(149.6deg);
+    clip-path: inset(1.64% 17.06% 13.24% 6.83%);
+    pointer-events: none;
+  }
+
+  /* Ribbon LOCKED & approved — ONLY trimmed bottom stem of calla lily (18%) so it never hangs too long */
+  .p2-lily {
+    left: -2px;
+    top: 510px;
+    width: 494px;
+    height: auto;
+    z-index: 7;
+    clip-path: inset(0 0 29% 3.02%);
+    pointer-events: none;
+  }
+
+  .p2-locket-wrap {
+    left: 300px;
+    top: 774px;
+    width: 353px;
+    height: 361px;
+    transform: rotate(25.2deg);
+    transform-origin: center center;
+    z-index: 10;
+    pointer-events: none;
+  }
+  .p2-locket-frame {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 2;
+  }
+  /* Delicate New Icon Script (display.ttf) R and C counter-rotated to match exact live page */
+  .p2-locket-letter {
+    position: absolute;
+    font-family: "LFPinyon", "LFScript", Georgia, serif;
+    font-size: 66px;
+    font-weight: 400;
+    color: #7e7556;
+    -webkit-text-stroke: 0.45px #7e7556;
+    z-index: 3;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .p2-locket-letter.r {
+    left: 34.2%;
+    top: 62.2%;
+    transform: translate(-50%, -50%) rotate(-52deg);
+  }
+  .p2-locket-letter.c {
+    left: 71.43%;
+    top: 47.2%;
+    transform: translate(-50%, -50%) rotate(-23deg);
+  }
+
+  /* --- Love Story polaroid & CLICK HERE FOR Details --- */
+  /* --- Groom & Bride family block --- */
+  .p2-couple-block {
+    left: 0;
+    right: 0;
+    top: 1090px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 90px;
+    z-index: 6;
+    text-align: center;
+  }
+  .p2-cb-col {
+    width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .p2-cb-hdr {
+    font-family: "LFScript", Georgia, serif;
+    font-size: 54px;
+    font-weight: 400;
+    line-height: 1.05;
+    color: #5b5232;
+    margin-bottom: 18px;
+  }
+  .p2-cb-parents {
+    font-family: var(--font-ko);
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    padding-left: 0.04em;
+    color: #5b5232;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+  .p2-cb-heart {
+    width: 14px;
+    height: 14px;
+    fill: #7e7556;
+    flex: none;
+    transform: translateY(1px);
+  }
+  .p2-cb-child {
+    font-family: var(--font-ko);
+    font-size: 25px;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    padding-left: 0.04em;
+    color: #5b5232;
+    margin-top: 8px;
+    line-height: 1.5;
+    white-space: nowrap;
+  }
+  .p2-cb-small {
+    font-size: 18px;
+    font-weight: 400;
+    color: #7e7556;
+    letter-spacing: 0.02em;
+    vertical-align: baseline;
+  }
+
+  .p2-mid-row {
+    left: 0;
+    top: 1794px;
+    width: 900px;
+    height: 455px;
+    z-index: 8;
+  }
+
+  /* Baby's breath bouquet & ivory satin ribbon tail clearly visible to the left of polaroid */
+  .p3-small-lily {
+    left: 20px;
+    top: 18px;
+    width: 272px;
+    height: auto;
+    z-index: 1;
+    transform: rotate(-8deg);
+    pointer-events: none;
+  }
+
+  .p3-lovestory-card {
+    left: 116px;
+    top: 66px;
+    width: 306px;
+    height: 360px;
+    z-index: 3;
+    transform: rotate(-5deg);
+    cursor: pointer;
+  }
+  .p3-ls-border {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 1;
+  }
+  .p3-ls-photo {
+    position: absolute;
+    left: 10.3%;
+    top: 5.9%;
+    width: 79.3%;
+    height: 67.5%;
+    object-fit: cover;
+    object-position: center 42%;
+    z-index: 2;
+  }
+  .p3-ls-label {
+    position: absolute;
+    left: 4.7%;
+    width: 90.4%;
+    top: 74.8%;
+    height: 17%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "LFScript", Georgia, serif;
+    font-size: 43.8px;
+    font-weight: 400;
+    letter-spacing: 0;
+    color: #664a38;
+    z-index: 3;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .p3-details-card {
+    left: 404px;
+    top: 22px;
+    width: 472px;
+    height: 389px;
+    z-index: 2;
+    transform: rotate(8deg);
+    cursor: pointer;
+  }
+  .p3-details-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    z-index: 1;
+  }
+  .p3-details-text {
+    position: absolute;
+    left: 38.4%;
+    top: 51.2%;
+    width: 280px;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    z-index: 4;
+    color: var(--ink);
+  }
+  .p3-details-text .top-line {
+    display: block;
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 19.6px;
+    letter-spacing: 2.94px;
+    padding-left: 2.94px;
+    text-transform: uppercase;
+    color: #5b5232;
+    margin-bottom: 24px;
+  }
+  .p3-details-text .big-word {
+    display: block;
+    font-family: "LFScript", Georgia, serif;
+    font-size: 77.9px;
+    font-weight: 400;
+    color: #5b5232;
+    line-height: 1.05;
+  }
+  /* 100.000% EXACT live Canva DOM coordinates for vintage key inside Details card (scaled from 448.3px -> 472px) */
+  .p3-details-clip {
+    position: absolute;
+    left: 86.76%;
+    top: 43.52%;
+    width: 69px;
+    height: auto;
+    transform: translate(-50%, -50%) rotate(161.3deg);
+    z-index: 3;
+    pointer-events: none;
+  }
+
+  /* --- Venue Text Block --- */
+  .p2-venue {
+    left: 0;
+    right: 0;
+    top: 1336px;
+    text-align: center;
+    color: var(--ink);
+    z-index: 6;
+    padding: 0 70px;
+  }
+  .p2-venue .eyebrow {
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 18px;
+    letter-spacing: 0.15em;
+    padding-left: 0.15em;
+    text-transform: uppercase;
+    color: #5b5232;
+    margin-bottom: 34px;
+  }
+  .p2-venue .name {
+    font-family: "LFScript", Georgia, serif;
+    font-size: 92px;
+    font-weight: 400;
+    line-height: 1.04;
+    margin-bottom: 52px;
+    color: #5b5232;
+  }
+  .p2-venue .ko-body {
+    font-family: var(--font-ko);
+    font-size: 22.5px;
+    font-weight: 400;
+    line-height: 1.78;
+    letter-spacing: -0.01em;
+    color: #5b5232;
+    word-break: keep-all;
+  }
+  .p2-venue .ko-lead {
+    font-weight: 500;
+    font-size: 28px;
+    letter-spacing: 0.06em;
+    padding-left: 0.06em;
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  /* --- Kindly Rsvp tray + envelope + Countdown cleanly spaced below --- */
+  .p2-rsvp-countdown {
+    left: 0;
+    top: 2337px;
+    width: 900px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 7;
+  }
+
+  .p3-rsvp-box {
+    position: relative;
+    width: 680px;
+    height: 455px;
+    cursor: pointer;
+  }
+  .p3-rsvp-frame {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 455px;
+    height: auto;
+    transform: translate(-50%, -50%) rotate(90deg);
+    z-index: 1;
+  }
+  .p3-rsvp-env {
+    position: absolute;
+    left: calc(50% + 9.5px);
+    top: 50%;
+    width: 560px;
+    height: auto;
+    transform: translate(-50%, -48%) rotate(-4.5deg);
+    z-index: 2;
+  }
+  /* Larger crisp typography matching original inside the envelope flap */
+  .p3-rsvp-text {
+    position: absolute;
+    left: calc(48.7% + 9.5px);
+    top: 49.2%;
+    width: 560px;
+    height: 373px;
+    transform: translate(-50%, -50%) rotate(-4.5deg);
+    text-align: center;
+    z-index: 3;
+    color: var(--ink);
+    pointer-events: none;
+  }
+  .p3-rsvp-mono {
+    position: absolute;
+    left: 48.6%;
+    top: 240px;
+    width: 88px;
+    height: auto;
+    display: block;
+    transform: translate(-50%, -50%);
+    filter: drop-shadow(0 4px 8px rgba(55, 42, 18, 0.24));
+  }
+  .p3-rsvp-ko {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 300px;
+    display: block;
+    font-family: var(--font-ko);
+    font-size: 21.8px;
+    font-weight: 400;
+    letter-spacing: 3.26px;
+    padding-left: 3.26px;
+    color: #5b5232;
+    line-height: 1.3;
+    text-align: center;
+  }
+  .p3-rsvp-text .kindly,
+  .p3-rsvp-text .rsvp {
+    display: block;
+    font-family: "LFScript", Georgia, serif;
+    font-size: 62.6px;
+    font-weight: 400;
+    color: #5b5232;
+    line-height: 1.08;
+  }
+  .p3-rsvp-text .click-here {
+    display: block;
+    margin-top: 80px;
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 21.8px;
+    letter-spacing: 3.26px;
+    padding-left: 3.26px;
+    text-transform: uppercase;
+    color: #5b5232;
+  }
+
+  .p2-countdown {
+    margin-top: 0;
+    margin-bottom: 88px;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+    color: var(--burgundy);
+    font-family: "LFSerif", Georgia, serif;
+    font-variant-numeric: tabular-nums;
+  }
+  .p2-closing-msg {
+    margin-top: 0;
+    margin-bottom: 88px;
+    font-family: var(--font-ko);
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.9;
+    color: #5b5232;
+    text-align: center;
+    word-break: keep-all;
+  }
+  .cd-unit {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 112px;
+  }
+  .cd-num {
+    font-size: 90px;
+    line-height: 1;
+    font-weight: 400;
+  }
+  .cd-lbl {
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 18px;
+    letter-spacing: 0.14em;
+    padding-left: 0.14em;
+    text-transform: uppercase;
+    color: var(--burgundy);
+    margin-top: 10px;
+  }
+  .cd-sep {
+    font-size: 82px;
+    line-height: 0.9;
+  }
+
+  /* --- Footer (B안: closing -> signature -> P+L -> Wishing Well tray -> share circles) --- */
+  .p2-footer {
+    left: 0;
+    right: 0;
+    top: 2337px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 6;
+  }
+  .p2-monogram {
+    width: 82px;
+    height: auto;
+    margin-bottom: 88px;
+  }
+  .p2-footer .p3-rsvp-box {
+    margin-bottom: 88px;
+  }
+  .p2-sincerely {
+    font-family: "LFSerif", Georgia, serif;
+    font-size: 25px;
+    letter-spacing: 0.18em;
+    padding-left: 0.18em;
+    text-transform: uppercase;
+    color: #5b5232;
+    margin-bottom: 32px;
+  }
+  .p2-sign-script {
+    font-family: "LFScript", Georgia, serif;
+    font-size: 108px;
+    font-weight: 400;
+    line-height: 1.08;
+    color: #5b5232;
+    margin-bottom: 48px;
+    text-align: center;
+  }
+  .p2-float-back {
+    position: fixed;
+    top: max(14px, env(safe-area-inset-top));
+    left: 14px;
+    z-index: 60;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border-radius: 999px;
+    border: 1px solid #b8b09e;
+    background: rgba(249, 246, 241, 0.86);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    color: #5b5232;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .p2-float-back svg {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: #5b5232;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    display: block;
+    transform: translateX(-0.5px);
+  }
+  .p2-share-row {
+    margin-top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 56px;
+  }
+  .p2-share-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+  }
+  .p2-share-circle {
+    width: 84px;
+    height: 84px;
+    border: 1.8px solid #b8b09e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }
+  .p2-share-circle svg {
+    width: 34px;
+    height: 34px;
+    stroke: #5b5232;
+    fill: none;
+    stroke-width: 1.6;
+  }
+  .p2-share-item.copied .p2-share-circle {
+    background: #ebe5d8;
+    border-color: #5b5232;
+  }
+  .copy-toast {
+    position: fixed;
+    left: 50%;
+    bottom: max(28px, calc(env(safe-area-inset-bottom) + 18px));
+    transform: translate(-50%, 12px);
+    padding: 11px 22px 11px calc(22px + 0.01em);
+    border-radius: 999px;
+    background: #5b5232;
+    color: #f7f3eb;
+    font-family: var(--font-ko);
+    font-size: 13.5px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    white-space: nowrap;
+    box-shadow: 0 8px 24px rgba(45, 38, 22, 0.22);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+    z-index: 10050;
+  }
+  .copy-toast.show {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+  .p2-share-lbl {
+    display: none;
+  }
+  .p2-formal {
+    font-family: "LFMain", sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 16px;
+  }
+  .p2-share-btn {
+    padding: 15px 46px;
+    min-height: 48px;
+    background: var(--ink);
+    color: #ffffff;
+    border: none;
+    border-radius: 999px;
+    font-family: "LFMain", sans-serif;
+    font-size: 16px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  /* =========================
+     SUB-PAGES (Details / Our Love Story / Kindly Rsvp)
+     Faithful to live demo.laceandfound.com screens
+     ========================= */
+  .subpage {
+    width: 100%;
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 0 0 max(48px, env(safe-area-inset-bottom));
+    color: var(--ink);
+    font-family: "LFMain", sans-serif;
+    background-color: var(--bg);
+    background-image: url("images/std-wife/assets/p2_linen.jpg");
+    background-size: 320px 320px;
+    background-repeat: repeat;
+    background-blend-mode: soft-light;
+    min-height: 100vh;
+  }
+
+  .sub-hero {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #f9f7f2;
+    background: #3d362a;
+  }
+  .sub-hero img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.62;
+  }
+  .sub-hero.bw img {
+    filter: grayscale(100%);
+    opacity: 0.56;
+  }
+  .sub-hero-inner {
+    position: relative;
+    z-index: 2;
+    padding: 0 24px;
+  }
+  .sub-hero h1 {
+    font-size: clamp(30px, 8vw, 44px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 10px;
+  }
+  .sub-hero p {
+    font-size: 14px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    line-height: 1.6;
+  }
+
+  .sub-body {
+    padding: 40px 24px 24px;
+    text-align: center;
+  }
+  .sub-eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--ink);
+    margin-bottom: 10px;
+  }
+  .sub-h2 {
+    font-size: clamp(28px, 7.5vw, 40px);
+    font-weight: 400;
+    line-height: 1.15;
+    margin-bottom: 24px;
+    color: var(--ink);
+  }
+  .sub-block {
+    margin-bottom: 26px;
+  }
+  .sub-block h3 {
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 6px;
+    color: var(--ink);
+  }
+  .sub-block p {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink-brown);
+    max-width: 460px;
+    margin: 0 auto;
+  }
+  .sub-divider {
+    width: 60px;
+    height: 1px;
+    background: var(--border-soft);
+    margin: 34px auto;
+  }
+
+  .timeline-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 16px;
+    max-width: 420px;
+    margin: 22px auto 0;
+  }
+  .tl-item .tl-time {
+    font-size: 18px;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .tl-item .tl-lbl {
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-brown);
+  }
+
+  .story-collage {
+    position: relative;
+    width: 320px;
+    height: 300px;
+    margin: 10px auto 34px;
+  }
+  .story-lily {
+    position: absolute;
+    left: -18px;
+    bottom: -10px;
+    width: 145px;
+    z-index: 5;
+    pointer-events: none;
+  }
+  .story-ribbon {
+    position: absolute;
+    right: -12px;
+    top: 38px;
+    width: 120px;
+    transform: rotate(150deg);
+    z-index: 2;
+    pointer-events: none;
+  }
+  .story-pol {
+    position: absolute;
+    background: #fff;
+    padding: 8px 8px 22px 8px;
+    box-shadow: 0 10px 24px rgba(45, 36, 22, 0.18);
+  }
+  .story-pol img {
+    width: 140px;
+    height: 150px;
+    object-fit: cover;
+    display: block;
+  }
+  .story-pol.p1 { left: 10px; top: 8px; transform: rotate(-4deg); }
+  .story-pol.p2 { right: 8px; top: 68px; transform: rotate(3deg); }
+  .story-locket-mini {
+    position: absolute;
+    left: 50%;
+    top: 38%;
+    width: 112px;
+    transform: translate(-50%, -50%);
+    z-index: 4;
+    pointer-events: none;
+  }
+  .story-lead {
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--ink);
+    max-width: 460px;
+    margin: 0 auto 22px;
+  }
+  .story-para {
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--ink-brown);
+    max-width: 460px;
+    margin: 0 auto 18px;
+  }
+
+  /* Faithful RSVP form matching /page-5 */
+  .rsvp-form {
+    max-width: 440px;
+    margin: 0 auto;
+    text-align: left;
+    padding: 0 8px;
+  }
+  .rsvp-field {
+    margin-bottom: 18px;
+  }
+  .rsvp-field label.f-lbl {
+    display: block;
+    font-size: 14px;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .rsvp-field input[type="text"],
+  .rsvp-field input[type="email"],
+  .rsvp-field textarea {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid rgba(91, 82, 50, 0.45);
+    border-radius: 6px;
+    background: transparent;
+    color: var(--ink);
+    font-family: "LFMain", sans-serif;
+    font-size: 15px;
+  }
+  .rsvp-field textarea {
+    min-height: 84px;
+    resize: vertical;
+  }
+  .rsvp-radio {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 0;
+    font-size: 14px;
+    color: var(--ink-brown);
+    cursor: pointer;
+  }
+  .rsvp-radio input {
+    width: 18px;
+    height: 18px;
+    accent-color: var(--ink);
+  }
+  .rsvp-submit-btn {
+    width: 100%;
+    min-height: 48px;
+    background: var(--ink);
+    color: #fff;
+    border: none;
+    border-radius: 999px;
+    font-family: "LFMain", sans-serif;
+    font-size: 15px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 8px;
+  }
+  .rsvp-saved-msg {
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--ink);
+    text-align: center;
+    min-height: 20px;
+  }
+
+  .sub-sign {
+    margin-top: 32px;
+    font-size: 15px;
+    color: var(--ink);
+    line-height: 1.7;
+  }
+  .sub-goback {
+    display: inline-block;
+    margin-top: 18px;
+    padding: 12px 28px;
+    min-height: 44px;
+    background: transparent;
+    border: 1px solid var(--border-soft);
+    border-radius: 999px;
+    font-family: "LFMain", sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ink);
+    cursor: pointer;
+  }
+  .p2-strip-card { cursor: pointer; }
+  .strip-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    background: rgba(24, 21, 16, 0.86);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: calc(env(safe-area-inset-top, 16px) + 40px) 20px calc(env(safe-area-inset-bottom, 16px) + 20px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.26s ease;
+  }
+  .strip-lightbox.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .strip-lightbox-inner {
+    background: #ffffff;
+    padding: 12px;
+    border-radius: 0;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-height: 82dvh;
+    max-width: min(84vw, 340px);
+    transform: scale(0.92);
+    transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+    overflow: hidden;
+  }
+  .strip-lightbox.open .strip-lightbox-inner {
+    transform: scale(1);
+  }
+  .strip-lightbox-inner img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: calc((82dvh - 54px) / 4);
+    height: auto;
+    object-fit: cover;
+    aspect-ratio: 4 / 3;
+    cursor: zoom-in;
+  }
+  .single-lightbox {
+    position: fixed;
+    inset: 0;
+    z-index: 10010;
+    background: rgba(14, 12, 9, 0.94);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: calc(env(safe-area-inset-top, 16px) + 44px) 16px calc(env(safe-area-inset-bottom, 16px) + 20px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .single-lightbox.open {
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .single-lightbox img {
+    max-width: 96vw;
+    max-height: 82dvh;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 0;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    transform: scale(0.92);
+    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    touch-action: pinch-zoom pan-x pan-y;
+    cursor: zoom-out;
+  }
+  .single-lightbox.open img {
+    transform: scale(1);
+  }
+  .single-lightbox-close {
+    position: fixed;
+    top: max(14px, env(safe-area-inset-top));
+    left: 14px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border-radius: 999px;
+    border: 1px solid #b8b09e;
+    background: rgba(249, 246, 241, 0.86);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    color: #5b5232;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10020;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .strip-lightbox-close {
+    position: fixed;
+    top: max(14px, env(safe-area-inset-top));
+    left: 14px;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border-radius: 999px;
+    border: 1px solid #b8b09e;
+    background: rgba(249, 246, 241, 0.86);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    color: #5b5232;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 10000;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .strip-lightbox-close svg,
+  .single-lightbox-close svg {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: #5b5232;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    display: block;
+    transform: translateX(-0.5px);
+  }
+  img {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    width: 100%;
+    max-width: 360px;
+    margin: 18px auto 30px;
+  }
+  .gallery-card {
+    background: #fff;
+    padding: 8px 8px 18px;
+    box-shadow: 0 8px 20px rgba(45, 36, 22, 0.12);
+    border-radius: 0;
+    cursor: zoom-in;
+    transition: transform 0.2s ease;
+  }
+  .gallery-card:active {
+    transform: scale(0.97);
+  }
+  .gallery-card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    background: #141414;
+  }
+  .gallery-title {
+    font-family: "LFScript", Georgia, serif;
+    font-size: 58px;
+    font-weight: 400;
+    color: #5b5232;
+    line-height: 1.05;
+    margin: 8px 0 6px;
+    text-align: center;
+  }
+  #page-4 .gallery-title { transform: translateX(2px); }
+  .gallery-sub {
+    font-family: "LFSerif", Georgia, serif;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--ink-muted, #7e7556);
+    text-align: center;
+    letter-spacing: 0.04em;
+    padding-left: 0.04em;
+    margin: 0 0 8px;
+  }
+
+  /* --- Wishing Well (exact IMG_1217 + IMG_1219 style) --- */
+  .ww-wrap {
+    width: 100%;
+    max-width: 374px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+  }
+  .ww-title {
+    font-family: "LFScript", Georgia, serif;
+    font-size: clamp(36px, 11vw, 48px);
+    font-weight: 400;
+    color: #5b5232;
+    line-height: 1.08;
+    margin: 10px auto 22px;
+    padding: 0;
+    white-space: nowrap;
+    text-align: center;
+    transform: translateX(-7px);
+  }
+  .ww-note {
+    font-family: var(--font-ko);
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.85;
+    color: #5b5232;
+    word-break: keep-all;
+    margin-bottom: 36px;
+  }
+  .ww-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .ww-tier2-btn {
+    width: 100%;
+    padding: 15px 18px;
+    border: none;
+    border-radius: 10px;
+    background: #e2ddd3;
+    color: #5b5232;
+    font-family: var(--font-ko);
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: background 0.18s ease;
+  }
+  .ww-tier2-btn.open-btn {
+    background: #c8bfad;
+  }
+  .ww-arrow {
+    font-size: 10px;
+    color: #5b5232;
+    opacity: 0.78;
+    transition: transform 0.2s ease;
+  }
+  .open-btn .ww-arrow {
+    transform: rotate(180deg);
+  }
+  .ww-list {
+    display: none;
+    flex-direction: column;
+    gap: 14px;
+    margin: 14px 0 6px;
+    text-align: left;
+  }
+  .ww-list.open {
+    display: flex;
+  }
+  .ww-item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+  .ww-label {
+    font-family: var(--font-ko);
+    font-size: 14px;
+    color: #5b5232;
+    padding-left: 2px;
+    letter-spacing: 0.01em;
+  }
+  .ww-role {
+    font-size: 12.5px;
+    color: #7e7556;
+    margin-right: 6px;
+  }
+  .ww-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 11px 14px;
+    border: 1px solid #b8b09e;
+    border-radius: 10px;
+    background: transparent;
+  }
+  .ww-acct {
+    font-family: var(--font-ko);
+    font-size: 14px;
+    color: #5b5232;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.01em;
+    user-select: text;
+    -webkit-user-select: text;
+  }
+  .ww-copy-btn {
+    flex: none;
+    width: 30px;
+    height: 30px;
+    border: none;
+    border-radius: 6px;
+    background: transparent;
+    color: #5b5232;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 0;
+  }
+  .ww-copy-btn svg {
+    width: 17px;
+    height: 17px;
+    stroke: #5b5232;
+    fill: none;
+    stroke-width: 1.5;
+  }
+  .ww-copy-btn.copied svg {
+    stroke: #5b5232;
+    stroke-width: 2;
+  }
+  .ww-cupids {
+    width: 142px;
+    height: auto;
+    margin: 44px auto 26px;
+    display: block;
+  }
+  .ww-goback {
+    position: fixed;
+    top: max(14px, env(safe-area-inset-top));
+    left: 14px;
+    z-index: 60;
+    margin: 0;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 1px solid #b8b09e;
+    border-radius: 999px;
+    background: rgba(249, 246, 241, 0.86);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    color: #5b5232;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .ww-goback svg {
+    width: 15px;
+    height: 15px;
+    fill: none;
+    stroke: #5b5232;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    display: block;
+    transform: translateX(-0.5px);
+  }
+</style>
+</head>
+<body>
+
+  <!-- =========================
+       PAGE 1: PHOTOBOOTH (4 cuts, straight drop)
+       ========================= -->
+  <section id="page-1" class="page active" aria-label="Photobooth Cover">
+    <div class="p1-wrap">
+      <p class="p1-eyebrow">we’re getting married!</p>
+      <h1 class="p1-title">Jisu &amp; Youjin</h1>
+
+      <div class="p1-stage" id="p1-stage" title="Tap to open">
+        <div class="p1-frame-wrap">
+          <img class="p1-frame-img" src="images/std-wife/assets/p1_frame.png" alt="Vintage gold photobooth frame">
+          <div class="p1-tap-label" id="p1-tap-label">TAP TO BEGIN</div>
+          <div class="p1-slot-mask">
+            <div class="p1-strip" id="p1-strip">
+              <div class="p1-cut"><img src="images/std-wife/assets/jisu_youjin_1.jpg" alt="Photo 1"></div>
+              <div class="p1-cut"><img src="images/std-wife/assets/jisu_youjin_2.jpg" alt="Photo 2"></div>
+              <div class="p1-cut"><img src="images/std-wife/assets/jisu_youjin_3.jpg" alt="Photo 3"></div>
+              <div class="p1-cut"><img src="images/std-wife/assets/jisu_youjin_4.jpg" alt="Photo 4"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" class="p1-open-btn" id="open-invitation-btn">TAP TO OPEN</button>
+    </div>
+  </section>
+
+  <!-- =========================
+       PAGE 2: SAVE THE DATE
+       ========================= -->
+  <section id="page-2" class="page" aria-label="Just Married">
+    <button type="button" class="p2-float-back" data-nav="page-1" aria-label="뒤로 가기">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+    </button>
+    <div class="p2-shell">
+      <div class="p2-canvas-outer" id="p2-outer">
+        <div class="p2-canvas" id="p2-canvas">
+
+          <!-- Open ivory envelope with tilted photo card, Jisu & Youjin tassel tag, and delicate P+L monogram -->
+          <div class="abs p2-envelope-wrap">
+            <img class="p2-env-back" src="images/std-wife/assets/env_back.png" alt="">
+            <div class="p2-env-card">
+              <div class="p2-env-photo-box" id="p2-env-photo-zoom" role="button" tabindex="0" aria-label="봉투 안 사진 크게 보기">
+                <img class="p2-env-photo" src="images/std-wife/assets/env_photo.png" alt="Just Married">
+                <div class="p2-env-scrim"></div>
+                <div class="p2-env-title">
+                  <span class="t-just">Just</span>
+                  <span class="t-married">Married</span>
+                </div>
+              </div>
+            </div>
+            <img class="p2-env-front" src="images/std-wife/assets/env_front.png" alt="">
+            <img class="p2-env-mono" src="images/std-wife/assets/pl_monogram_thin.png" alt="P &amp; L monogram">
+            <div class="p2-env-tag-wrap">
+              <img class="p2-env-tag-img" src="images/std-wife/assets/env_tag.png" alt="">
+              <div class="p2-env-tag-text">
+                <span>Jisu</span>
+                <span class="amp">&amp;</span>
+                <span>Youjin</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Pure original gold vinyl disc (753x753 centered square, zero artificial ring/filter) -->
+          <div class="abs p2-record-wrap paused" id="record-toggle" role="button" tabindex="0" aria-label="Toggle music disc">
+            <img class="p2-record-disc" src="images/std-wife/assets/p3_cd_perfect.png" alt="Gold vinyl record">
+            <button type="button" class="p2-record-btn" aria-label="Play or pause">
+              <svg id="record-icon" viewBox="0 0 24 24">
+                <path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>
+              </svg>
+            </button>
+            <audio id="vinyl-audio" src="images/std-wife/assets/bgm.mp3" preload="none" playsinline loop></audio>
+          </div>
+
+          <div class="p2-lower-shift">
+
+          <div class="abs p2-oval-wrap">
+            <img class="p2-oval-frame" src="images/std-wife/assets/p2_oval_frame.png" alt="Ruffled oval frame">
+            <div class="p2-save-text">
+              <span class="t-day">FRIDAY</span>
+              <span class="t-month">December</span>
+              <span class="t-daynum">25</span>
+              <span class="t-year">2026</span>
+            </div>
+          </div>
+
+          <!-- 4-cut strip matching Page 1 -->
+          <div class="abs p2-strip-card" id="p2-strip-zoom" role="button" tabindex="0" aria-label="인생네컷 크게 보기">
+            <div class="p2-strip-cut"><img src="images/std-wife/assets/jisu_youjin_1.jpg" alt="Photo 1"></div>
+            <div class="p2-strip-cut"><img src="images/std-wife/assets/jisu_youjin_2.jpg" alt="Photo 2"></div>
+            <div class="p2-strip-cut"><img src="images/std-wife/assets/jisu_youjin_3.jpg" alt="Photo 3"></div>
+            <div class="p2-strip-cut"><img src="images/std-wife/assets/jisu_youjin_4.jpg" alt="Photo 4"></div>
+          </div>
+
+
+          <img class="abs p2-ribbon" src="images/std-wife/assets/p2_ribbon.png" alt="">
+          <img class="abs p2-lily" src="images/std-wife/assets/p2_lily.png" alt="">
+
+          <!-- Exact IMG_1186 double-heart gold locket with woven linen hearts & script R / C -->
+          <div class="abs p2-locket-wrap">
+            <img class="p2-locket-frame" src="images/std-wife/assets/p2_locket_filled.png" alt="">
+            <span class="p2-locket-letter r">P</span>
+            <span class="p2-locket-letter c">L</span>
+          </div>
+
+          <!-- Love Story polaroid & CLICK HERE FOR Details -->
+          <div class="abs p2-mid-row">
+            <img class="abs p3-small-lily" src="images/std-wife/assets/p3_small_lily.png" alt="">
+
+            <div class="abs p3-lovestory-card" id="p2-lovestory-zoom" role="button" tabindex="0" aria-label="사진 크게 보기">
+              <img class="p3-ls-border" src="images/std-wife/assets/p3_lovestory_border.png" alt="">
+              <img class="p3-ls-photo" src="images/std-wife/assets/jisu_youjin_1.jpg" alt="Jisu &amp; Youjin">
+            </div>
+
+            <div class="abs p3-details-card" data-nav="page-3" role="button" tabindex="0">
+              <img class="p3-details-bg" src="images/std-wife/assets/p3_details_bg2.png" alt="">
+              <div class="p3-details-text">
+                <span class="big-word">Photos</span>
+              </div>
+              <img class="p3-details-clip" src="images/std-wife/assets/p3_details_clip.png" alt="">
+            </div>
+          </div>
+
+          <div class="abs p2-couple-block">
+            <div class="p2-cb-col">
+              <div class="p2-cb-hdr">Groom</div>
+              <div class="p2-cb-parents">
+                <span>박성오</span>
+                <svg class="p2-cb-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>김형옥</span>
+                <span class="p2-cb-small">의</span>
+              </div>
+              <div class="p2-cb-child"><span class="p2-cb-small">차남</span>&nbsp;&nbsp;박지수</div>
+            </div>
+            <div class="p2-cb-col">
+              <div class="p2-cb-hdr">Bride</div>
+              <div class="p2-cb-parents">
+                <span>이승희</span>
+                <svg class="p2-cb-heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                <span>안애경</span>
+                <span class="p2-cb-small">의</span>
+              </div>
+              <div class="p2-cb-child"><span class="p2-cb-small">장녀</span>&nbsp;&nbsp;이유진</div>
+            </div>
+          </div>
+
+          <div class="abs p2-venue">
+            <p class="eyebrow">A GENTLE NOTE</p>
+            <p class="name">Simply, Us</p>
+            <p class="ko-body">
+              <span class="ko-lead">결혼합니다.</span>
+              요란하지 않게, 저희답게 시작하려 합니다.<br>
+              식은 올리지 않기로 했지만, 그 시작을 가장 먼저 알리고 싶은 분들께<br>
+              이렇게 소식을 전합니다.
+            </p>
+          </div>
+
+          <!-- B안 Footer: closing -> signature -> P+L -> Wishing Well tray -> share circles -->
+          <div class="abs p2-footer">
+            <p class="p2-closing-msg">
+              보내 주시는 축하의 마음, 오래오래 기억하겠습니다.<br>
+              저희 두 사람의 결혼 소식을 함께 기뻐해 주셔서 감사합니다.
+            </p>
+            <p class="p2-sincerely">SINCERELY</p>
+            <p class="p2-sign-script">Jisu &amp;<br>Youjin</p>
+            <img class="p2-monogram" src="images/std-wife/assets/pl_monogram_thin_olive.png" alt="P &amp; L monogram">
+            <div class="p3-rsvp-box" data-nav="page-5" role="button" tabindex="0">
+              <img class="p3-rsvp-frame" src="images/std-wife/assets/p3_rsvp_frame.png" alt="">
+              <img class="p3-rsvp-env" src="images/std-wife/assets/p3_rsvp_env.png" alt="">
+              <div class="p3-rsvp-text">
+                <img class="p3-rsvp-mono" src="images/std-wife/assets/pl_wax_seal.png" alt="P &amp; L wax seal">
+                <span class="p3-rsvp-ko">마음 전하실 곳</span>
+              </div>
+            </div>
+            <div class="p2-share-row" aria-label="Share">
+              <button type="button" class="p2-share-item" id="share-kakao-btn" aria-label="Share via KakaoTalk">
+                <span class="p2-share-circle">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4.5c-4.7 0-8.5 3-8.5 6.7 0 2.4 1.6 4.5 4 5.7l-.9 3.1c-.1.3.2.5.4.3l3.6-2.4c.5.1.9.1 1.4.1 4.7 0 8.5-3 8.5-6.8S16.7 4.5 12 4.5z"></path></svg>
+                </span>
+                <span class="p2-share-lbl" id="share-kakao-lbl">KAKAO</span>
+              </button>
+              <button type="button" class="p2-share-item" id="share-link-btn" aria-label="Copy link">
+                <span class="p2-share-circle">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.07 0l2.83-2.83a5 5 0 0 0-7.07-7.07L11.4 4.5"></path><path d="M14 11a5 5 0 0 0-7.07 0L4.1 13.83a5 5 0 0 0 7.07 7.07l1.42-1.42"></path></svg>
+                </span>
+                <span class="p2-share-lbl" id="share-link-lbl">LINK</span>
+              </button>
+            </div>
+          </div>
+
+          </div><!-- /.p2-lower-shift -->
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       PAGE 3: WEDDING DETAILS (faithful to /details)
+       ========================= -->
+  <section id="page-3" class="page" aria-label="Photos">
+    <div class="subpage">
+      <div class="sub-body" style="padding-top: max(72px, calc(env(safe-area-inset-top) + 56px));">
+
+        <div class="gallery-grid" id="details-gallery">
+          <div class="gallery-card"><img src="images/std-wife/assets/jisu_youjin_1.jpg" alt="Jisu &amp; Youjin 1"></div>
+          <div class="gallery-card"><img src="images/std-wife/assets/jisu_youjin_2.jpg" alt="Jisu &amp; Youjin 2"></div>
+          <div class="gallery-card"><img src="images/std-wife/assets/jisu_youjin_3.jpg" alt="Jisu &amp; Youjin 3"></div>
+          <div class="gallery-card"><img src="images/std-wife/assets/jisu_youjin_4.jpg" alt="Jisu &amp; Youjin 4"></div>
+        </div>
+
+        <button type="button" class="ww-goback" data-nav="page-2" aria-label="뒤로 가기">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       PAGE 4: GALLERY
+       ========================= -->
+  <section id="page-4" class="page" aria-label="Gallery">
+    <div class="subpage">
+      <div class="sub-body" style="padding-top: max(72px, calc(env(safe-area-inset-top) + 56px));">
+
+        <div class="gallery-grid" id="gallery-grid">
+          <div class="gallery-card"><img src="images/std-wife/assets/jisu_youjin_1.jpg" alt="Jisu &amp; Youjin 1"></div>
+          <div class="gallery-card"><img src="images/std-wife/assets/jisu_youjin_2.jpg" alt="Jisu &amp; Youjin 2"></div>
+          <div class="gallery-card"><img src="images/std-wife/assets/jisu_youjin_3.jpg" alt="Jisu &amp; Youjin 3"></div>
+          <div class="gallery-card"><img src="images/std-wife/assets/jisu_youjin_4.jpg" alt="Jisu &amp; Youjin 4"></div>
+        </div>
+
+        <button type="button" class="ww-goback" data-nav="page-2" aria-label="뒤로 가기">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       PAGE 5: KINDLY RSVP (faithful to /page-5)
+       ========================= -->
+  <section id="page-5" class="page" aria-label="Wishing Well">
+    <div class="subpage">
+      <div class="sub-body" style="padding-top: max(56px, env(safe-area-inset-top)); padding-bottom: max(56px, env(safe-area-inset-bottom));">
+        <div class="ww-wrap">
+          <p class="ww-note">
+            마음을 전하고 싶다는 분들이 계셔서<br>
+            조심스럽게 남겨 둡니다.<br>
+            축하해 주시는 것만으로 충분하니<br>
+            부담 갖지 않으셨으면 합니다.
+          </p>
+
+          <div class="ww-panel" id="ww-main-panel">
+            <div>
+              <button type="button" class="ww-tier2-btn" data-ww-target="ww-groom-list" aria-expanded="false">
+                <span>신랑</span>
+                <span class="ww-arrow">▼</span>
+              </button>
+              <div class="ww-list" id="ww-groom-list">
+                <div class="ww-item">
+                  <div class="ww-label"><span class="ww-role">신랑</span>박지수</div>
+                  <div class="ww-box">
+                    <span class="ww-acct">은행명 000-0000-0000</span>
+                    <button type="button" class="ww-copy-btn" data-copy="은행명 000-0000-0000 (박지수)" aria-label="박지수 계좌 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"></rect><path d="M5 15H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5h9.5A1.5 1.5 0 0 1 15 4v1"></path></svg></button>
+                  </div>
+                </div>
+                <div class="ww-item">
+                  <div class="ww-label"><span class="ww-role">혼주 부</span>박성오</div>
+                  <div class="ww-box">
+                    <span class="ww-acct">은행명 000-0000-0000</span>
+                    <button type="button" class="ww-copy-btn" data-copy="은행명 000-0000-0000 (박성오)" aria-label="박성오 계좌 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"></rect><path d="M5 15H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5h9.5A1.5 1.5 0 0 1 15 4v1"></path></svg></button>
+                  </div>
+                </div>
+                <div class="ww-item">
+                  <div class="ww-label"><span class="ww-role">혼주 모</span>김형옥</div>
+                  <div class="ww-box">
+                    <span class="ww-acct">은행명 000-0000-0000</span>
+                    <button type="button" class="ww-copy-btn" data-copy="은행명 000-0000-0000 (김형옥)" aria-label="김형옥 계좌 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"></rect><path d="M5 15H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5h9.5A1.5 1.5 0 0 1 15 4v1"></path></svg></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <button type="button" class="ww-tier2-btn" data-ww-target="ww-bride-list" aria-expanded="false">
+                <span>신부</span>
+                <span class="ww-arrow">▼</span>
+              </button>
+              <div class="ww-list" id="ww-bride-list">
+                <div class="ww-item">
+                  <div class="ww-label"><span class="ww-role">신부</span>이유진</div>
+                  <div class="ww-box">
+                    <span class="ww-acct">은행명 000-0000-0000</span>
+                    <button type="button" class="ww-copy-btn" data-copy="은행명 000-0000-0000 (이유진)" aria-label="이유진 계좌 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"></rect><path d="M5 15H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5h9.5A1.5 1.5 0 0 1 15 4v1"></path></svg></button>
+                  </div>
+                </div>
+                <div class="ww-item">
+                  <div class="ww-label"><span class="ww-role">혼주 부</span>이승희</div>
+                  <div class="ww-box">
+                    <span class="ww-acct">은행명 000-0000-0000</span>
+                    <button type="button" class="ww-copy-btn" data-copy="은행명 000-0000-0000 (이승희)" aria-label="이승희 계좌 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"></rect><path d="M5 15H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5h9.5A1.5 1.5 0 0 1 15 4v1"></path></svg></button>
+                  </div>
+                </div>
+                <div class="ww-item">
+                  <div class="ww-label"><span class="ww-role">혼주 모</span>안애경</div>
+                  <div class="ww-box">
+                    <span class="ww-acct">은행명 000-0000-0000</span>
+                    <button type="button" class="ww-copy-btn" data-copy="은행명 000-0000-0000 (안애경)" aria-label="안애경 계좌 복사"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="1.5"></rect><path d="M5 15H4a1.5 1.5 0 0 1-1.5-1.5V4A1.5 1.5 0 0 1 4 2.5h9.5A1.5 1.5 0 0 1 15 4v1"></path></svg></button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" class="ww-goback" data-nav="page-2" aria-label="뒤로 가기">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<div class="strip-lightbox" id="strip-lightbox" aria-hidden="true" role="dialog" aria-label="인생네컷 확대 보기">
+  <button type="button" class="strip-lightbox-close" id="strip-lightbox-close" aria-label="뒤로 가기">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+  </button>
+  <div class="strip-lightbox-inner">
+    <img src="images/std-wife/assets/jisu_youjin_1.jpg" alt="Photo 1">
+    <img src="images/std-wife/assets/jisu_youjin_2.jpg" alt="Photo 2">
+    <img src="images/std-wife/assets/jisu_youjin_3.jpg" alt="Photo 3">
+    <img src="images/std-wife/assets/jisu_youjin_4.jpg" alt="Photo 4">
+  </div>
+</div>
+<div class="single-lightbox" id="single-lightbox" aria-hidden="true" role="dialog" aria-label="사진 한 컷 크게 보기">
+  <button type="button" class="single-lightbox-close" id="single-lightbox-close" aria-label="뒤로 가기">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"></polyline></svg>
+  </button>
+  <img id="single-lightbox-img" src="" alt="확대 사진">
+</div>
+<div class="copy-toast" id="copy-toast" role="status" aria-live="polite"></div>
+<script>
+(function() {
+  const pages = Array.from(document.querySelectorAll('.page'));
+  const strip = document.getElementById('p1-strip');
+  const openBtn = document.getElementById('open-invitation-btn');
+  const stage = document.getElementById('p1-stage');
+  const p2Outer = document.getElementById('p2-outer');
+  const p2Canvas = document.getElementById('p2-canvas');
+
+  function scalePage2() {
+    const p2 = document.getElementById('page-2');
+    if (!p2.classList.contains('active')) return;
+    const availW = Math.min(window.innerWidth, 900);
+    const scale = availW / 900;
+    p2Canvas.style.transform = `scale(${scale})`;
+    p2Outer.style.height = `${4128.8 * scale}px`;
+    p2Outer.style.width = `${Math.ceil(900 * scale)}px`;
+  }
+
+  let currentPage = 'page-1';
+  let lastPage2ScrollY = 0;
+
+  function showPage(id) {
+    const prevPage = currentPage;
+    if (prevPage === 'page-2' && (id === 'page-3' || id === 'page-4' || id === 'page-5')) {
+      lastPage2ScrollY = window.scrollY || window.pageYOffset || document.documentElement.scrollTop || 0;
+    }
+    currentPage = id;
+    pages.forEach(p => p.classList.toggle('active', p.id === id));
+    if (id === 'page-1') {
+      strip.classList.remove('drop');
+      void strip.offsetWidth;
+      strip.classList.add('drop');
+      window.scrollTo(0, 0);
+    } else if (id === 'page-2') {
+      scalePage2();
+      const targetY = (prevPage === 'page-3' || prevPage === 'page-4' || prevPage === 'page-5') ? lastPage2ScrollY : 0;
+      requestAnimationFrame(() => { window.scrollTo(0, targetY); });
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }
+
+  let hasAutoPlayed = false;
+  function autoPlayVinylOnce() {
+    if (hasAutoPlayed || !vinylAudio) return;
+    hasAutoPlayed = true;
+    vinylAudio.currentTime = 0;
+    const p = vinylAudio.play();
+    if (p && typeof p.then === 'function') {
+      p.then(() => syncRecordUI(true)).catch(() => {
+        hasAutoPlayed = false;
+        syncRecordUI(false);
+      });
+    } else {
+      syncRecordUI(true);
+    }
+  }
+  const tapLabel = document.getElementById('p1-tap-label');
+  let p1State = 'idle'; // 'idle' -> 'printing' -> 'ready'
+  function handleP1Action() {
+    if (p1State === 'idle') {
+      p1State = 'printing';
+      if (tapLabel) tapLabel.classList.add('hidden');
+      strip.classList.add('drop');
+      setTimeout(() => {
+        openBtn.classList.add('show');
+        p1State = 'ready';
+      }, 2700);
+    } else if (p1State === 'ready') {
+      showPage('page-2');
+      autoPlayVinylOnce();
+    }
+  }
+  openBtn.addEventListener('click', handleP1Action);
+  stage.addEventListener('click', handleP1Action);
+  document.querySelectorAll('[data-nav]').forEach(el => {
+    el.addEventListener('click', () => showPage(el.getAttribute('data-nav')));
+  });
+  window.addEventListener('resize', scalePage2);
+
+  // Record toggle synced with real vinyl audio track (plays once, no loop)
+  const recordWrap = document.getElementById('record-toggle');
+  const recordIcon = document.getElementById('record-icon');
+  const vinylAudio = document.getElementById('vinyl-audio');
+  function syncRecordUI(isPlaying) {
+    if (!recordWrap || !recordIcon) return;
+    recordWrap.classList.toggle('paused', !isPlaying);
+    recordIcon.innerHTML = isPlaying
+      ? '<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>'
+      : '<path d="M8 5v14l11-7z"/>';
+  }
+  if (recordWrap && recordIcon && vinylAudio) {
+    syncRecordUI(false);
+    recordWrap.addEventListener('click', function() {
+      if (vinylAudio.paused) {
+        if (vinylAudio.ended) vinylAudio.currentTime = 0;
+        const p = vinylAudio.play();
+        if (p && typeof p.then === 'function') {
+          p.then(() => syncRecordUI(true)).catch(() => syncRecordUI(false));
+        } else {
+          syncRecordUI(true);
+        }
+      } else {
+        vinylAudio.pause();
+        syncRecordUI(false);
+      }
+    });
+    vinylAudio.addEventListener('ended', function() {
+      syncRecordUI(false);
+    });
+  }
+
+  // RSVP form persistence (one key per field)
+  const form = document.getElementById('rsvp-form');
+  if (form) {
+  const msg = document.getElementById('rsvp-saved-msg');
+  const rfEmail = document.getElementById('rf-email');
+  const rfName = document.getElementById('rf-name');
+  const rfOther = document.getElementById('rf-other');
+  const rfNotes = document.getElementById('rf-notes');
+
+  if (localStorage.getItem('rsvp_email')) rfEmail.value = localStorage.getItem('rsvp_email');
+  if (localStorage.getItem('rsvp_name')) rfName.value = localStorage.getItem('rsvp_name');
+  if (localStorage.getItem('rsvp_other')) rfOther.value = localStorage.getItem('rsvp_other');
+  if (localStorage.getItem('rsvp_notes')) rfNotes.value = localStorage.getItem('rsvp_notes');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    localStorage.setItem('rsvp_email', rfEmail.value.trim());
+    localStorage.setItem('rsvp_name', rfName.value.trim());
+    localStorage.setItem('rsvp_other', rfOther.value.trim());
+    localStorage.setItem('rsvp_notes', rfNotes.value.trim());
+    ['attend', 'starter', 'entree', 'dessert', 'diet'].forEach(name => {
+      const checked = form.querySelector(`input[name="${name}"]:checked`);
+      if (checked) localStorage.setItem('rsvp_' + name, checked.value);
+    });
+    msg.textContent = 'Thank you! Your RSVP has been saved.';
+  });
+  }
+})();
+  // Page 2 4-cut strip lightbox zoom
+  const stripTrigger = document.getElementById('p2-strip-zoom');
+  const stripLb = document.getElementById('strip-lightbox');
+  const stripClose = document.getElementById('strip-lightbox-close');
+  if (stripTrigger && stripLb && stripClose) {
+    function openStripLb() {
+      stripLb.classList.add('open');
+      stripLb.setAttribute('aria-hidden', 'false');
+    }
+    function closeStripLb() {
+      stripLb.classList.remove('open');
+      stripLb.setAttribute('aria-hidden', 'true');
+    }
+    stripTrigger.addEventListener('click', openStripLb);
+    stripTrigger.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openStripLb(); }
+    });
+    stripClose.addEventListener('click', (e) => { e.stopPropagation(); closeStripLb(); });
+    stripLb.addEventListener('click', (e) => { if (e.target === stripLb) closeStripLb(); });
+    const singleLb = document.getElementById('single-lightbox');
+    const singleImg = document.getElementById('single-lightbox-img');
+    const singleClose = document.getElementById('single-lightbox-close');
+    function openSingleLb(src, alt) {
+      if (!singleLb || !singleImg) return;
+      singleImg.src = src;
+      singleImg.alt = alt || '확대 사진';
+      singleLb.classList.add('open');
+      singleLb.setAttribute('aria-hidden', 'false');
+    }
+    function closeSingleLb() {
+      if (!singleLb) return;
+      singleLb.classList.remove('open');
+      singleLb.setAttribute('aria-hidden', 'true');
+    }
+    stripLb.querySelectorAll('.strip-lightbox-inner img').forEach((img) => {
+      img.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openSingleLb(img.getAttribute('src'), img.getAttribute('alt'));
+      });
+    });
+    document.querySelectorAll('#gallery-grid img, #details-gallery img').forEach((img) => {
+      img.addEventListener('click', (e) => {
+        e.stopPropagation();
+        openSingleLb(img.getAttribute('src'), img.getAttribute('alt'));
+      });
+    });
+    const lovestoryZoom = document.getElementById('p2-lovestory-zoom');
+    if (lovestoryZoom) {
+      lovestoryZoom.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const lsImg = lovestoryZoom.querySelector('.p3-ls-photo');
+        if (lsImg) openSingleLb(lsImg.getAttribute('src'), lsImg.getAttribute('alt') || 'Jisu & Youjin');
+      });
+      lovestoryZoom.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          const lsImg = lovestoryZoom.querySelector('.p3-ls-photo');
+          if (lsImg) openSingleLb(lsImg.getAttribute('src'), lsImg.getAttribute('alt') || 'Jisu & Youjin');
+        }
+      });
+    }
+    const envPhotoZoom = document.getElementById('p2-env-photo-zoom');
+    if (envPhotoZoom) {
+      envPhotoZoom.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const envImg = envPhotoZoom.querySelector('.p2-env-photo');
+        if (envImg) openSingleLb(envImg.getAttribute('src'), envImg.getAttribute('alt') || '봉투 사진');
+      });
+      envPhotoZoom.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          const envImg = envPhotoZoom.querySelector('.p2-env-photo');
+          if (envImg) openSingleLb(envImg.getAttribute('src'), envImg.getAttribute('alt') || '봉투 사진');
+        }
+      });
+    }
+    if (singleClose) singleClose.addEventListener('click', (e) => { e.stopPropagation(); closeSingleLb(); });
+    if (singleLb) singleLb.addEventListener('click', (e) => { if (e.target === singleLb || e.target === singleImg) closeSingleLb(); });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        if (singleLb && singleLb.classList.contains('open')) closeSingleLb();
+        else closeStripLb();
+      }
+    });
+  }
+  // Block long-press / right-click / drag saving of images
+  document.addEventListener('contextmenu', (e) => {
+    if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+  });
+  document.addEventListener('dragstart', (e) => {
+    if (e.target && e.target.tagName === 'IMG') e.preventDefault();
+  });
+</script>
+
+<script>
+(() => {
+  const mainBtn = document.getElementById('ww-main-btn');
+  const mainPanel = document.getElementById('ww-main-panel');
+  if (mainBtn && mainPanel) {
+    mainBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = mainPanel.classList.toggle('open');
+      mainBtn.classList.toggle('open-btn', open);
+      mainBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  }
+  document.querySelectorAll('[data-ww-target]').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const target = document.getElementById(btn.dataset.wwTarget);
+      if (!target) return;
+      const open = target.classList.toggle('open');
+      btn.classList.toggle('open-btn', open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  const copyToastEl = document.getElementById('copy-toast');
+  let copyToastTimer = null;
+  function showCopyToast(msg) {
+    if (!copyToastEl) return;
+    copyToastEl.textContent = msg;
+    copyToastEl.classList.add('show');
+    clearTimeout(copyToastTimer);
+    copyToastTimer = setTimeout(() => { copyToastEl.classList.remove('show'); }, 1500);
+  }
+  const checkSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+
+  document.querySelectorAll('.ww-copy-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const txt = btn.dataset.copy || '';
+      const ta = document.createElement('textarea');
+      ta.value = txt;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { ta.setSelectionRange(0, txt.length); } catch (e) {}
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showCopyToast(ok ? '계좌번호가 복사되었습니다' : '계좌번호를 길게 눌러 복사해 주세요');
+      if (!ok || btn.dataset.busy) return;
+      btn.dataset.busy = '1';
+      const origHtml = btn.innerHTML;
+      btn.innerHTML = checkSvg;
+      btn.classList.add('copied');
+      setTimeout(() => { btn.innerHTML = origHtml; btn.classList.remove('copied'); delete btn.dataset.busy; }, 1500);
+    });
+  });
+  // Share buttons (Kakao & Link)
+  const SHARE_URL = 'https://jacobgotk555-creator.github.io/wedding-invitation/save-the-date.html';
+  const SHARE_IMAGE = 'https://jacobgotk555-creator.github.io/wedding-invitation/images/kakao-card-v2.jpg';
+  const KAKAO_JS_KEY = 'a9eecf40a56e163a7657903637444b7b';
+  const shareUrl = SHARE_URL;
+  function ensureKakao() {
+    if (!window.Kakao) return false;
+    try {
+      if (!Kakao.isInitialized()) Kakao.init(KAKAO_JS_KEY);
+      return !!Kakao.isInitialized();
+    } catch (e) { return false; }
+  }
+  ensureKakao();
+  function copyTextFallback(txt) {
+    const ta = document.createElement('textarea');
+    ta.value = txt;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try { ta.setSelectionRange(0, txt.length); } catch (e) {}
+    let ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    document.body.removeChild(ta);
+    return ok;
+  }
+  function flashShareCheck(btn) {
+    const circle = btn.querySelector('.p2-share-circle');
+    if (!circle || btn.dataset.busy) return;
+    btn.dataset.busy = '1';
+    const origSvg = circle.innerHTML;
+    circle.innerHTML = checkSvg;
+    btn.classList.add('copied');
+    setTimeout(() => {
+      circle.innerHTML = origSvg;
+      btn.classList.remove('copied');
+      delete btn.dataset.busy;
+    }, 1500);
+  }
+  const sKakao = document.getElementById('share-kakao-btn');
+  if (sKakao) {
+    sKakao.addEventListener('click', () => {
+      if (ensureKakao()) {
+        try {
+          Kakao.Share.sendDefault({
+            objectType: 'feed',
+            content: {
+              title: '박지수♥이유진',
+              description: '결혼합니다.',
+              imageUrl: SHARE_IMAGE,
+              imageWidth: 800,
+              imageHeight: 800,
+              link: { mobileWebUrl: SHARE_URL, webUrl: SHARE_URL }
+            },
+            buttons: [
+              {
+                title: '모바일 청첩장 보기',
+                link: { mobileWebUrl: SHARE_URL, webUrl: SHARE_URL }
+              }
+            ]
+          });
+          return;
+        } catch (e) {}
+      }
+      if (navigator.share) {
+        navigator.share({ title: '박지수♥이유진', text: '결혼합니다.', url: shareUrl }).catch(() => {});
+      } else {
+        const ok = copyTextFallback(shareUrl);
+        if (ok) flashShareCheck(sKakao);
+        showCopyToast(ok ? '링크가 복사되었습니다' : '주소창에서 링크를 복사해 주세요');
+      }
+    });
+  }
+  const sLink = document.getElementById('share-link-btn');
+  if (sLink) {
+    sLink.addEventListener('click', () => {
+      const ok = copyTextFallback(shareUrl);
+      if (ok) flashShareCheck(sLink);
+      showCopyToast(ok ? '링크가 복사되었습니다' : '주소창에서 링크를 복사해 주세요');
+    });
+  }
+  // Tap empty background on subpages (page-3, page-4, page-5) to return to page-2
+  ['page-3', 'page-4', 'page-5'].forEach((pid) => {
+    const pg = document.getElementById(pid);
+    if (!pg) return;
+    pg.style.cursor = 'pointer';
+    pg.addEventListener('click', (e) => {
+      if (e.target.closest('button, a, img, input, .gallery-card, .ww-tier2-btn, .ww-box, .ww-acct, .ww-copy-btn, .ww-item, .ww-label, .ww-note, .ww-panel')) return;
+      const backBtn = pg.querySelector('.ww-goback');
+      if (backBtn) backBtn.click();
+    });
+  });
+})();
+</script>
+</body>
+</html>
